@@ -1,0 +1,68 @@
+JOB ID: 559
+bond before compression: 56, after: 15
+After sweep 1: Energy=-0.3333941121782258,D=200,ϵ=0.00010243084271359242, time cost: 92.26602602005005s, eigtime: 78.75919151306152, Memory usage: 0MB 
+After sweep 2: Energy=-0.33339578232540035,D=200,ϵ=9.083516626184814e-5, time cost: 64.12084197998047s, eigtime: 55.347479820251465, Memory usage: 0MB 
+After sweep 3: Energy=-0.3333960288367377,D=200,ϵ=9.360727043637894e-5, time cost: 54.7851619720459s, eigtime: 44.81612420082092, Memory usage: 0MB 
+After sweep 4: Energy=-0.33339607289789897,D=200,ϵ=8.22960040372016e-5, time cost: 62.889196157455444s, eigtime: 52.62989068031311, Memory usage: 0MB 
+After sweep 5: Energy=-0.33339608171743357,D=200,ϵ=7.472340148895715e-5, time cost: 56.332870960235596s, eigtime: 45.898892879486084, Memory usage: 0MB 
+After sweep 6: Energy=-0.333396083416519,D=200,ϵ=6.94904547480562e-5, time cost: 57.99895906448364s, eigtime: 50.168330907821655, Memory usage: 0MB 
+After sweep 7: Energy=-0.33339608375315166,D=200,ϵ=6.878587581327279e-5, time cost: 61.245229959487915s, eigtime: 52.025800704956055, Memory usage: 0MB 
+After sweep 8: Energy=-0.33339608383533786,D=200,ϵ=6.878181998294495e-5, time cost: 58.14579391479492s, eigtime: 48.25905418395996, Memory usage: 0MB 
+After sweep 9: Energy=-0.3333960838594072,D=200,ϵ=6.87788767793193e-5, time cost: 54.313745975494385s, eigtime: 46.48933529853821, Memory usage: 0MB 
+After sweep 10: Energy=-0.3333960838682318,D=200,ϵ=6.877626071834579e-5, time cost: 53.86180305480957s, eigtime: 45.08330583572388, Memory usage: 0MB 
+After sweep 11: Energy=-0.33339608387232955,D=200,ϵ=6.877401546059898e-5, time cost: 53.58954310417175s, eigtime: 45.61449360847473, Memory usage: 0MB 
+After sweep 12: Energy=-0.3333960838746377,D=200,ϵ=6.877229486694356e-5, time cost: 59.38758993148804s, eigtime: 51.06582236289978, Memory usage: 0MB 
+GC live:           681.456 MiB
+JIT:                10.892 MiB
+Max. RSS:         2899.113 MiB
+Tot mem:         515791.008 MiB
+Free mem:        309364.762 MiB
+
+After sweep 13: Energy=-0.3333961090238856,D=300,ϵ=2.515128100962134e-5, time cost: 110.35178709030151s, eigtime: 95.25375723838806, Memory usage: 0MB 
+After sweep 14: Energy=-0.33339610994389574,D=300,ϵ=2.755676325745344e-5, time cost: 124.52646398544312s, eigtime: 106.24665975570679, Memory usage: 0MB 
+After sweep 15: Energy=-0.3333961100294654,D=300,ϵ=2.7759187551421462e-5, time cost: 124.5320839881897s, eigtime: 108.91747832298279, Memory usage: 0MB 
+After sweep 16: Energy=-0.33339611004737857,D=300,ϵ=2.790087681506487e-5, time cost: 108.60472702980042s, eigtime: 95.47866463661194, Memory usage: 0MB 
+After sweep 17: Energy=-0.3333961100527622,D=300,ϵ=2.7980526795900006e-5, time cost: 111.95924997329712s, eigtime: 97.3952784538269, Memory usage: 0MB 
+After sweep 18: Energy=-0.33339611005474823,D=300,ϵ=2.8027261965279582e-5, time cost: 107.11018991470337s, eigtime: 94.57409930229187, Memory usage: 0MB 
+GC live:           879.503 MiB
+JIT:                16.037 MiB
+Max. RSS:         3343.660 MiB
+Tot mem:         515791.008 MiB
+Free mem:        372995.184 MiB
+
+After sweep 19: Energy=-0.3333961135051433,D=400,ϵ=1.3065767569800145e-5, time cost: 195.5824258327484s, eigtime: 170.05596137046814, Memory usage: 0MB 
+After sweep 20: Energy=-0.3333961136169401,D=400,ϵ=1.3611821687805854e-5, time cost: 217.744323015213s, eigtime: 185.6997754573822, Memory usage: 0MB 
+After sweep 21: Energy=-0.33339611363018845,D=400,ϵ=1.37486927311055e-5, time cost: 208.81553196907043s, eigtime: 176.8772873878479, Memory usage: 0MB 
+After sweep 22: Energy=-0.33339611363362404,D=400,ϵ=1.3817921728778616e-5, time cost: 199.02062487602234s, eigtime: 170.9864912033081, Memory usage: 0MB 
+After sweep 23: Energy=-0.33339611363475397,D=400,ϵ=1.3855874556207805e-5, time cost: 198.16602516174316s, eigtime: 173.16133570671082, Memory usage: 0MB 
+After sweep 24: Energy=-0.33339611363513844,D=400,ϵ=1.3877814338648114e-5, time cost: 217.26448678970337s, eigtime: 186.19271969795227, Memory usage: 0MB 
+GC live:          1398.355 MiB
+JIT:                16.352 MiB
+Max. RSS:         3624.863 MiB
+Tot mem:         515791.008 MiB
+Free mem:        356579.387 MiB
+
+After sweep 25: Energy=-0.3333961145949705,D=600,ϵ=4.4168614550382694e-6, time cost: 419.1983790397644s, eigtime: 348.34110927581787, Memory usage: 0MB 
+After sweep 26: Energy=-0.3333961146244785,D=600,ϵ=4.719491180702469e-6, time cost: 474.9306991100311s, eigtime: 397.28692412376404, Memory usage: 0MB 
+After sweep 27: Energy=-0.333396114627367,D=600,ϵ=4.752775887383974e-6, time cost: 479.6826889514923s, eigtime: 399.17022371292114, Memory usage: 0MB 
+After sweep 28: Energy=-0.3333961146279532,D=600,ϵ=4.776084276792607e-6, time cost: 455.5802550315857s, eigtime: 383.42555975914, Memory usage: 0MB 
+After sweep 29: Energy=-0.33339611462809354,D=600,ϵ=4.7889623925277474e-6, time cost: 467.85289311408997s, eigtime: 391.9364130496979, Memory usage: 0MB 
+After sweep 30: Energy=-0.3333961146281237,D=600,ϵ=4.796339189436743e-6, time cost: 499.29092288017273s, eigtime: 423.71934819221497, Memory usage: 0MB 
+GC live:          1079.091 MiB
+JIT:                16.366 MiB
+Max. RSS:         4348.172 MiB
+Tot mem:         515791.008 MiB
+Free mem:        307649.609 MiB
+
+After sweep 31: Energy=-0.33339611473569547,D=800,ϵ=2.150936833915316e-6, time cost: 691.6419110298157s, eigtime: 580.0679383277893, Memory usage: 0MB 
+After sweep 32: Energy=-0.3333961147384808,D=800,ϵ=2.2221396581791567e-6, time cost: 756.0306010246277s, eigtime: 658.0519516468048, Memory usage: 0MB 
+After sweep 33: Energy=-0.3333961147387273,D=800,ϵ=2.242987277447914e-6, time cost: 780.6227219104767s, eigtime: 678.9795718193054, Memory usage: 0MB 
+After sweep 34: Energy=-0.33339611473877306,D=800,ϵ=2.2535505338812767e-6, time cost: 746.8812229633331s, eigtime: 644.5530450344086, Memory usage: 0MB 
+After sweep 35: Energy=-0.3333961147387759,D=800,ϵ=2.258980849255013e-6, time cost: 744.1085569858551s, eigtime: 644.2102749347687, Memory usage: 0MB 
+After sweep 36: Energy=-0.3333961147387783,D=800,ϵ=2.2619770635880645e-6, time cost: 701.1129729747772s, eigtime: 605.0069324970245, Memory usage: 0MB 
+GC live:          1669.230 MiB
+JIT:                16.388 MiB
+Max. RSS:         5322.246 MiB
+Tot mem:         515791.008 MiB
+Free mem:        311460.570 MiB
+

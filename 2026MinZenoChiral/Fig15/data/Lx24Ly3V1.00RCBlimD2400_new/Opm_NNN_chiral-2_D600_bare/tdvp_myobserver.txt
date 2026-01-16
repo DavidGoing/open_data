@@ -1,0 +1,3683 @@
+jobID: 477, init_excite_mpo max bond dim: 5
+Initial state overlap with ground state: 0.8733174360958333
+After sweep 1: ,ϵ=4.7144582632718406e-5, time cost: 1240.9822671413422s, expotential_time: 1112.5696992874146ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.728735656846185e-11,).
+
+GC live:          5417.977 MiB
+JIT:                13.732 MiB
+Max. RSS:         8554.906 MiB
+Tot mem:         515791.035 MiB
+Free mem:        352285.105 MiB
+
+After sweep 2: ,ϵ=5.052461491279382e-5, time cost: 1130.3667550086975s, expotential_time: 1017.905148267746ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.982082235428933e-11,).
+
+GC live:          5391.535 MiB
+JIT:                13.732 MiB
+Max. RSS:         8606.793 MiB
+Tot mem:         515791.035 MiB
+Free mem:        321537.801 MiB
+
+After sweep 3: ,ϵ=5.7479483604675257e-5, time cost: 1268.052083015442s, expotential_time: 1141.8095307350159ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.03873040068706e-11,).
+
+GC live:          4948.508 MiB
+JIT:                13.733 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        331608.328 MiB
+
+After sweep 4: ,ϵ=6.666663971914573e-5, time cost: 1338.7545909881592s, expotential_time: 1205.1242172718048ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.07058110175078e-11,).
+
+GC live:          5394.630 MiB
+JIT:                13.733 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        335849.242 MiB
+
+After sweep 5: ,ϵ=7.63044973234799e-5, time cost: 1186.2143638134003s, expotential_time: 1072.4649465084076ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.089956262538054e-11,).
+
+GC live:          4826.511 MiB
+JIT:                13.733 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        320027.773 MiB
+
+After sweep 6: ,ϵ=8.536626867679308e-5, time cost: 1254.0792450904846s, expotential_time: 1125.8226172924042ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.099262489026876e-11,).
+
+GC live:          5090.902 MiB
+JIT:                13.736 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        319764.812 MiB
+
+After sweep 7: ,ϵ=9.438703530069234e-5, time cost: 1159.4392631053925s, expotential_time: 1038.7655601501465ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.127306008058374e-11,).
+
+GC live:          4911.356 MiB
+JIT:                13.736 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        342860.852 MiB
+
+After sweep 8: ,ϵ=0.00010382804867919934, time cost: 1143.3230819702148s, expotential_time: 1023.6636364459991ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.228272872675625e-11,).
+
+GC live:          5382.697 MiB
+JIT:                13.736 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        320767.285 MiB
+
+After sweep 9: ,ϵ=0.00011390593646087242, time cost: 1170.3358671665192s, expotential_time: 1046.7780060768127ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.387636667471334e-11,).
+
+GC live:          4650.051 MiB
+JIT:                13.736 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        327374.969 MiB
+
+After sweep 10: ,ϵ=0.000128120545883628, time cost: 1182.2903490066528s, expotential_time: 1059.069503545761ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.475086192782776e-11,).
+
+GC live:          5271.910 MiB
+JIT:                13.736 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        319400.941 MiB
+
+After sweep 11: ,ϵ=0.00014193430447103416, time cost: 1214.428365945816s, expotential_time: 1086.4887926578522ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.495556308009584e-11,).
+
+GC live:          5068.489 MiB
+JIT:                13.736 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        319003.910 MiB
+
+After sweep 12: ,ϵ=0.00015460586971363915, time cost: 1322.7321441173553s, expotential_time: 1172.0362412929535ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.507842928790437e-11,).
+
+GC live:          5389.292 MiB
+JIT:                13.737 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        325400.340 MiB
+
+After sweep 13: ,ϵ=0.00016625669430092273, time cost: 1081.7433619499207s, expotential_time: 973.426326751709ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.525175210969131e-11,).
+
+GC live:          5404.127 MiB
+JIT:                13.741 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        337414.918 MiB
+
+After sweep 14: ,ϵ=0.0001851634762782561, time cost: 1167.6188139915466s, expotential_time: 1041.3646314144135ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.53813172424819e-11,).
+
+GC live:          5390.483 MiB
+JIT:                13.741 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        349055.352 MiB
+
+After sweep 15: ,ϵ=0.00020499377801978891, time cost: 874.1117467880249s, expotential_time: 796.172257900238ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.57791661110868e-11,).
+
+GC live:          4655.731 MiB
+JIT:                13.741 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        357006.121 MiB
+
+After sweep 16: ,ϵ=0.00022685528812594767, time cost: 799.1766021251678s, expotential_time: 731.6356582641602ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.604402263803163e-11,).
+
+GC live:          4887.429 MiB
+JIT:                13.741 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        374206.461 MiB
+
+After sweep 17: ,ϵ=0.00024873496883099375, time cost: 848.3129551410675s, expotential_time: 777.2576773166656ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.583455193953157e-11,).
+
+GC live:          4658.036 MiB
+JIT:                13.742 MiB
+Max. RSS:         8626.848 MiB
+Tot mem:         515791.035 MiB
+Free mem:        356517.750 MiB
+
+After sweep 18: ,ϵ=0.0002599975609862044, time cost: 797.0585489273071s, expotential_time: 732.716540813446ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.556810159120866e-11,).
+
+GC live:          4888.200 MiB
+JIT:                13.744 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368411.988 MiB
+
+After sweep 19: ,ϵ=0.00029283385450402537, time cost: 754.4050550460815s, expotential_time: 695.8119747638702ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.649487323568525e-11,).
+
+GC live:          5052.147 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        366879.938 MiB
+
+After sweep 20: ,ϵ=0.0003240968985954245, time cost: 774.4942879676819s, expotential_time: 713.480096578598ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.865760773358614e-11,).
+
+GC live:          4743.624 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        331404.270 MiB
+
+After sweep 21: ,ϵ=0.0003348502842695204, time cost: 752.0789589881897s, expotential_time: 694.1589272022247ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0104541321520145e-10,).
+
+GC live:          5131.882 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        331954.246 MiB
+
+After sweep 22: ,ϵ=0.0003652372976884489, time cost: 916.3865699768066s, expotential_time: 830.919625043869ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0288789950964598e-10,).
+
+GC live:          5333.161 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        358585.996 MiB
+
+After sweep 23: ,ϵ=0.00039507676612745196, time cost: 1009.1951231956482s, expotential_time: 905.0606451034546ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0359831951311356e-10,).
+
+GC live:          4897.386 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        332908.254 MiB
+
+After sweep 24: ,ϵ=0.00042434148929727653, time cost: 941.0688629150391s, expotential_time: 851.4829988479614ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0388005430646143e-10,).
+
+GC live:          4836.187 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        346546.953 MiB
+
+After sweep 25: ,ϵ=0.00045451055422767, time cost: 754.2987332344055s, expotential_time: 695.8472657203674ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0544509742301517e-10,).
+
+GC live:          5139.287 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        348374.262 MiB
+
+After sweep 26: ,ϵ=0.00048411580153009004, time cost: 757.599494934082s, expotential_time: 697.6503448486328ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0790165180015077e-10,).
+
+GC live:          4903.442 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        344309.359 MiB
+
+After sweep 27: ,ϵ=0.0005132110106205373, time cost: 762.6901569366455s, expotential_time: 701.5622220039368ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0975491887976042e-10,).
+
+GC live:          5139.373 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        340171.727 MiB
+
+After sweep 28: ,ϵ=0.0005448871444171057, time cost: 746.5369338989258s, expotential_time: 689.2248768806458ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1166059813635998e-10,).
+
+GC live:          4910.524 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        332697.332 MiB
+
+After sweep 29: ,ϵ=0.0005806810667653724, time cost: 758.7714960575104s, expotential_time: 696.3743419647217ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1424985535508843e-10,).
+
+GC live:          5250.939 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368513.715 MiB
+
+After sweep 30: ,ϵ=0.0006208402617368699, time cost: 828.5603950023651s, expotential_time: 761.9754197597504ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1764215153251854e-10,).
+
+GC live:          4890.257 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        331629.453 MiB
+
+After sweep 31: ,ϵ=0.0006629988080914756, time cost: 744.8196768760681s, expotential_time: 686.5394961833954ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.206475747856364e-10,).
+
+GC live:          5299.887 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        346865.508 MiB
+
+After sweep 32: ,ϵ=0.0007044452369420778, time cost: 750.7173719406128s, expotential_time: 691.6034028530121ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.222664653838082e-10,).
+
+GC live:          4733.245 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        341797.812 MiB
+
+After sweep 33: ,ϵ=0.0007411499897428976, time cost: 802.8173589706421s, expotential_time: 735.1709322929382ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2289471275061011e-10,).
+
+GC live:          4735.198 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        348446.855 MiB
+
+After sweep 34: ,ϵ=0.0007743737955345009, time cost: 758.3131370544434s, expotential_time: 697.1426618099213ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2356152429465643e-10,).
+
+GC live:          5258.055 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        362632.082 MiB
+
+After sweep 35: ,ϵ=0.000811284184276541, time cost: 752.4592220783234s, expotential_time: 694.7329421043396ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2487652341765345e-10,).
+
+GC live:          5543.989 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        332787.273 MiB
+
+After sweep 36: ,ϵ=0.0008471223932543684, time cost: 759.4483199119568s, expotential_time: 700.6243841648102ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2638143100513903e-10,).
+
+GC live:          4930.819 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        334120.469 MiB
+
+After sweep 37: ,ϵ=0.0008816555286648356, time cost: 760.9494540691376s, expotential_time: 702.1951336860657ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2765518817486225e-10,).
+
+GC live:          5312.942 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        367586.473 MiB
+
+After sweep 38: ,ϵ=0.0009213282358916542, time cost: 859.0203230381012s, expotential_time: 787.4721772670746ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2901333437098027e-10,).
+
+GC live:          4734.780 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        333444.281 MiB
+
+After sweep 39: ,ϵ=0.0009584658661549718, time cost: 901.4930210113525s, expotential_time: 822.6877727508545ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3086561733613072e-10,).
+
+GC live:          5281.175 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        337353.230 MiB
+
+After sweep 40: ,ϵ=0.000994526665675795, time cost: 833.9956610202789s, expotential_time: 763.9479398727417ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3316940642665885e-10,).
+
+GC live:          4897.585 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        393156.391 MiB
+
+After sweep 41: ,ϵ=0.0010351540474528179, time cost: 771.6377921104431s, expotential_time: 710.42742228508ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3538274231548828e-10,).
+
+GC live:          5377.513 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403311.309 MiB
+
+After sweep 42: ,ϵ=0.0010827859340385576, time cost: 765.1744589805603s, expotential_time: 704.572450876236ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3714342221086002e-10,).
+
+GC live:          4902.495 MiB
+JIT:                13.745 MiB
+Max. RSS:         8705.566 MiB
+Tot mem:         515791.035 MiB
+Free mem:        380591.047 MiB
+
+After sweep 43: ,ϵ=0.0011367253031533135, time cost: 743.8822600841522s, expotential_time: 682.5522637367249ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.380316255583049e-10,).
+
+GC live:          5261.437 MiB
+JIT:                13.745 MiB
+Max. RSS:         8718.438 MiB
+Tot mem:         515791.035 MiB
+Free mem:        380656.945 MiB
+
+After sweep 44: ,ϵ=0.0011925091165887014, time cost: 765.6948440074921s, expotential_time: 706.3874251842499ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3812818911793479e-10,).
+
+GC live:          5362.639 MiB
+JIT:                13.745 MiB
+Max. RSS:         8718.438 MiB
+Tot mem:         515791.035 MiB
+Free mem:        380545.566 MiB
+
+After sweep 45: ,ϵ=0.0012434292737483845, time cost: 752.5122330188751s, expotential_time: 691.1522834300995ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.380631079959083e-10,).
+
+GC live:          5261.740 MiB
+JIT:                13.745 MiB
+Max. RSS:         8718.438 MiB
+Tot mem:         515791.035 MiB
+Free mem:        381255.160 MiB
+
+After sweep 46: ,ϵ=0.001284516422037654, time cost: 793.4464690685272s, expotential_time: 726.345151424408ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3863008150368258e-10,).
+
+GC live:          5287.796 MiB
+JIT:                13.745 MiB
+Max. RSS:         8718.438 MiB
+Tot mem:         515791.035 MiB
+Free mem:        381521.902 MiB
+
+After sweep 47: ,ϵ=0.0013186076312331188, time cost: 789.7096529006958s, expotential_time: 724.069091796875ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3987640509933832e-10,).
+
+GC live:          5240.612 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        398193.543 MiB
+
+After sweep 48: ,ϵ=0.001354025648029297, time cost: 790.5344159603119s, expotential_time: 726.155330657959ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4114081521116192e-10,).
+
+GC live:          4887.743 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        380441.711 MiB
+
+After sweep 49: ,ϵ=0.0013990924960149904, time cost: 745.746190071106s, expotential_time: 686.3811845779419ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4257575421701017e-10,).
+
+GC live:          5331.117 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        395056.582 MiB
+
+After sweep 50: ,ϵ=0.001455023905531758, time cost: 765.5127217769623s, expotential_time: 702.2841610908508ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.438541886545248e-10,).
+
+GC live:          4892.230 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378305.934 MiB
+
+After sweep 51: ,ϵ=0.0015109306512278312, time cost: 839.9021830558777s, expotential_time: 768.0642523765564ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.448158695898611e-10,).
+
+GC live:          5256.154 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        394657.223 MiB
+
+After sweep 52: ,ϵ=0.0015623041776904522, time cost: 922.7253949642181s, expotential_time: 840.5627794265747ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4660173733922297e-10,).
+
+GC live:          5505.185 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        390522.867 MiB
+
+After sweep 53: ,ϵ=0.0016107394201599053, time cost: 913.5101089477539s, expotential_time: 829.7401955127716ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4904800851202623e-10,).
+
+GC live:          4834.777 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377688.062 MiB
+
+After sweep 54: ,ϵ=0.0016572655127132377, time cost: 1052.9934680461884s, expotential_time: 943.1429994106293ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5023749373492964e-10,).
+
+GC live:          4745.893 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378415.527 MiB
+
+After sweep 55: ,ϵ=0.00170235694024266, time cost: 1053.7220599651337s, expotential_time: 943.2678878307343ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4943779032219722e-10,).
+
+GC live:          4847.966 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378143.895 MiB
+
+After sweep 56: ,ϵ=0.0017454346709476008, time cost: 1186.104504108429s, expotential_time: 1053.4183945655823ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4826489150838254e-10,).
+
+GC live:          4844.243 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        391508.559 MiB
+
+After sweep 57: ,ϵ=0.0017882118905343256, time cost: 1381.1245419979095s, expotential_time: 1224.201236486435ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.48135864304736e-10,).
+
+GC live:          4884.102 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377848.559 MiB
+
+After sweep 58: ,ϵ=0.0018346190277298434, time cost: 1275.3293948173523s, expotential_time: 1147.4292287826538ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.485896255452412e-10,).
+
+GC live:          4796.965 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377955.367 MiB
+
+After sweep 59: ,ϵ=0.0018847472875905555, time cost: 746.7641410827637s, expotential_time: 688.6557312011719ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.496804482294818e-10,).
+
+GC live:          4799.228 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        402422.465 MiB
+
+After sweep 60: ,ϵ=0.001937243135204425, time cost: 748.690915107727s, expotential_time: 688.5127646923065ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5188245743127448e-10,).
+
+GC live:          4919.275 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        381210.043 MiB
+
+After sweep 61: ,ϵ=0.0019912345326523364, time cost: 745.0995559692383s, expotential_time: 684.115963935852ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5375154372563737e-10,).
+
+GC live:          4803.717 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378579.094 MiB
+
+After sweep 62: ,ϵ=0.0020448359050313516, time cost: 750.2435631752014s, expotential_time: 690.7125334739685ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.540561315289755e-10,).
+
+GC live:          5152.324 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        405734.516 MiB
+
+After sweep 63: ,ϵ=0.0020967202159082373, time cost: 752.7664151191711s, expotential_time: 693.1733484268188ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5292857614695276e-10,).
+
+GC live:          5128.431 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377713.898 MiB
+
+After sweep 64: ,ϵ=0.0021448075102677346, time cost: 755.6956081390381s, expotential_time: 695.5576691627502ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5132077069045308e-10,).
+
+GC live:          5130.681 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378696.406 MiB
+
+After sweep 65: ,ϵ=0.002186503427524193, time cost: 781.1362099647522s, expotential_time: 716.5634169578552ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5018113362027774e-10,).
+
+GC live:          5132.844 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378414.262 MiB
+
+After sweep 66: ,ϵ=0.0022243220728384856, time cost: 780.6009800434113s, expotential_time: 715.7935199737549ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.498527962305133e-10,).
+
+GC live:          5158.406 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378336.668 MiB
+
+After sweep 67: ,ϵ=0.002263635381058564, time cost: 782.0768890380859s, expotential_time: 717.1066772937775ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5057293755628153e-10,).
+
+GC live:          5447.389 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        396773.402 MiB
+
+After sweep 68: ,ϵ=0.0023055122512836857, time cost: 751.0944538116455s, expotential_time: 690.9738876819611ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5265897499348402e-10,).
+
+GC live:          4995.847 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378256.230 MiB
+
+After sweep 69: ,ϵ=0.002346476832277443, time cost: 766.7568571567535s, expotential_time: 705.250214099884ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5581000564377247e-10,).
+
+GC live:          4944.860 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        398865.977 MiB
+
+After sweep 70: ,ϵ=0.0023913694741930468, time cost: 749.9891920089722s, expotential_time: 692.2309377193451ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5826480563819828e-10,).
+
+GC live:          5262.258 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377225.914 MiB
+
+After sweep 71: ,ϵ=0.0024357807908311118, time cost: 750.8097519874573s, expotential_time: 691.321382522583ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5819766698681224e-10,).
+
+GC live:          5264.513 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377771.949 MiB
+
+After sweep 72: ,ϵ=0.002476632714035328, time cost: 752.0605051517487s, expotential_time: 690.7926459312439ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.552773668137518e-10,).
+
+GC live:          4943.340 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        393000.250 MiB
+
+After sweep 73: ,ϵ=0.002525866253091544, time cost: 828.4065659046173s, expotential_time: 757.6779835224152ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.5161525312058529e-10,).
+
+GC live:          4945.596 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378959.188 MiB
+
+After sweep 74: ,ϵ=0.002574083376884001, time cost: 750.0442979335785s, expotential_time: 687.9085340499878ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4973679412746524e-10,).
+
+GC live:          5108.275 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377663.457 MiB
+
+After sweep 75: ,ϵ=0.0026265079873650722, time cost: 795.9441797733307s, expotential_time: 727.9920003414154ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4935295039970113e-10,).
+
+GC live:          5128.544 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        379569.727 MiB
+
+After sweep 76: ,ϵ=0.0026710228135567444, time cost: 800.8030228614807s, expotential_time: 737.3314957618713ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4877254602939206e-10,).
+
+GC live:          4997.106 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        405878.582 MiB
+
+After sweep 77: ,ϵ=0.0027123905441930854, time cost: 753.5671701431274s, expotential_time: 694.9247078895569ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.480199483041778e-10,).
+
+GC live:          5065.066 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        379871.715 MiB
+
+After sweep 78: ,ϵ=0.002754179045472834, time cost: 747.0940141677856s, expotential_time: 689.5009016990662ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4795205666821244e-10,).
+
+GC live:          5028.313 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        376805.168 MiB
+
+After sweep 79: ,ϵ=0.00279397705361743, time cost: 749.2930691242218s, expotential_time: 689.8743541240692ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.480161000173707e-10,).
+
+GC live:          5316.889 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        376827.625 MiB
+
+After sweep 80: ,ϵ=0.002833321696862835, time cost: 757.8115661144257s, expotential_time: 697.2839548587799ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.474879008797421e-10,).
+
+GC live:          5047.515 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        386478.348 MiB
+
+After sweep 81: ,ϵ=0.0028821387078044034, time cost: 843.795480966568s, expotential_time: 770.246912240982ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4677736020215184e-10,).
+
+GC live:          5256.277 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        390797.383 MiB
+
+After sweep 82: ,ϵ=0.0029306451547920485, time cost: 756.9863169193268s, expotential_time: 698.520060300827ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4649597968479473e-10,).
+
+GC live:          5323.650 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377050.801 MiB
+
+After sweep 83: ,ϵ=0.002970737650049981, time cost: 756.158900976181s, expotential_time: 696.5613634586334ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.465637433608854e-10,).
+
+GC live:          4849.238 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        392991.020 MiB
+
+After sweep 84: ,ϵ=0.0030055466475129365, time cost: 755.6319119930267s, expotential_time: 695.9863107204437ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4635646591837057e-10,).
+
+GC live:          5240.835 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377551.793 MiB
+
+After sweep 85: ,ϵ=0.0030367933587172025, time cost: 749.1964800357819s, expotential_time: 689.0031280517578ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4602747458656547e-10,).
+
+GC live:          4839.074 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377142.605 MiB
+
+After sweep 86: ,ϵ=0.0030654810396065347, time cost: 750.2498731613159s, expotential_time: 690.845153093338ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4590848825252697e-10,).
+
+GC live:          5140.919 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        376742.953 MiB
+
+After sweep 87: ,ϵ=0.003097137526054246, time cost: 739.927356004715s, expotential_time: 681.5557990074158ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4576819286434172e-10,).
+
+GC live:          5022.460 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        388670.297 MiB
+
+After sweep 88: ,ϵ=0.0031336390277423207, time cost: 757.2882430553436s, expotential_time: 697.2429630756378ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4554455957618454e-10,).
+
+GC live:          5026.755 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377437.270 MiB
+
+After sweep 89: ,ϵ=0.0031709421451946293, time cost: 756.5478870868683s, expotential_time: 697.4869394302368ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4511597291912816e-10,).
+
+GC live:          5156.916 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        376475.770 MiB
+
+After sweep 90: ,ϵ=0.0032065869488145976, time cost: 747.3873898983002s, expotential_time: 690.8901827335358ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4380144022591232e-10,).
+
+GC live:          5254.248 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377542.707 MiB
+
+After sweep 91: ,ϵ=0.0032421282611155193, time cost: 747.4889891147614s, expotential_time: 688.6944346427917ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4169174204340978e-10,).
+
+GC live:          5033.413 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        392372.191 MiB
+
+After sweep 92: ,ϵ=0.003280535317110174, time cost: 979.1911721229553s, expotential_time: 882.3281569480896ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.4005916539414126e-10,).
+
+GC live:          5061.693 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        376119.809 MiB
+
+After sweep 93: ,ϵ=0.00332362418926278, time cost: 850.0804309844971s, expotential_time: 777.7391769886017ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.394878678602878e-10,).
+
+GC live:          5061.112 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        388521.539 MiB
+
+After sweep 94: ,ϵ=0.003369549178036867, time cost: 742.1006150245667s, expotential_time: 681.673168182373ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3885397201406916e-10,).
+
+GC live:          4883.272 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378414.945 MiB
+
+After sweep 95: ,ϵ=0.003409693540463242, time cost: 738.6236951351166s, expotential_time: 678.5151689052582ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3711708445023039e-10,).
+
+GC live:          4889.145 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        394958.926 MiB
+
+After sweep 96: ,ϵ=0.003438768939958607, time cost: 807.7624080181122s, expotential_time: 743.0221183300018ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3501510049706902e-10,).
+
+GC live:          4890.718 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378476.902 MiB
+
+After sweep 97: ,ϵ=0.0034622590287223688, time cost: 728.1211929321289s, expotential_time: 671.5057322978973ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3362674248625293e-10,).
+
+GC live:          5049.486 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377843.742 MiB
+
+After sweep 98: ,ϵ=0.0034887853726782935, time cost: 743.8290619850159s, expotential_time: 684.5606067180634ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3289779581342137e-10,).
+
+GC live:          5048.002 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378062.258 MiB
+
+After sweep 99: ,ϵ=0.003517583568175146, time cost: 742.5844469070435s, expotential_time: 683.342048406601ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.322503018192485e-10,).
+
+GC live:          4822.224 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377675.617 MiB
+
+After sweep 100: ,ϵ=0.003543979389836369, time cost: 748.7011890411377s, expotential_time: 690.0216999053955ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3169704910813894e-10,).
+
+GC live:          5534.132 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377834.852 MiB
+
+After sweep 101: ,ϵ=0.003563708249234913, time cost: 751.3424348831177s, expotential_time: 692.6859364509583ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3139513984801458e-10,).
+
+GC live:          5130.879 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        393308.020 MiB
+
+After sweep 102: ,ϵ=0.0035809989010976285, time cost: 898.6055629253387s, expotential_time: 817.3112273216248ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3132893876732297e-10,).
+
+GC live:          5367.204 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377927.305 MiB
+
+After sweep 103: ,ϵ=0.0035997257400040544, time cost: 764.4941120147705s, expotential_time: 702.3117098808289ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3157434643912587e-10,).
+
+GC live:          5127.657 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        392999.316 MiB
+
+After sweep 104: ,ϵ=0.0036187138824118723, time cost: 746.9166421890259s, expotential_time: 687.9994788169861ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3179052494309913e-10,).
+
+GC live:          5195.224 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        378495.660 MiB
+
+After sweep 105: ,ϵ=0.003635880558070397, time cost: 758.6946790218353s, expotential_time: 696.5335984230042ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.315000019860925e-10,).
+
+GC live:          4919.252 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377777.988 MiB
+
+After sweep 106: ,ϵ=0.003652483018537112, time cost: 745.5437009334564s, expotential_time: 687.0117633342743ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.3072291059116998e-10,).
+
+GC live:          4921.510 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        377633.133 MiB
+
+After sweep 107: ,ϵ=0.0036715072806273157, time cost: 1070.0488288402557s, expotential_time: 967.8843846321106ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.295843375874279e-10,).
+
+GC live:          4888.382 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        389489.785 MiB
+
+After sweep 108: ,ϵ=0.003692673901581279, time cost: 1237.996412038803s, expotential_time: 1112.7897934913635ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2788205156014443e-10,).
+
+GC live:          5500.223 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368699.227 MiB
+
+After sweep 109: ,ϵ=0.00371156232293267, time cost: 1193.4539849758148s, expotential_time: 1073.0388116836548ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.257760894399467e-10,).
+
+GC live:          4884.790 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        370125.160 MiB
+
+After sweep 110: ,ϵ=0.0037286926713713683, time cost: 1247.228882074356s, expotential_time: 1110.9908928871155ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.240296881441192e-10,).
+
+GC live:          5142.770 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        385013.469 MiB
+
+After sweep 111: ,ϵ=0.003747984321030387, time cost: 1283.231194972992s, expotential_time: 1146.2436032295227ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.230413607614937e-10,).
+
+GC live:          4800.083 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        369021.500 MiB
+
+After sweep 112: ,ϵ=0.003767792973016173, time cost: 1286.0885708332062s, expotential_time: 1151.6708753108978ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2258514571403709e-10,).
+
+GC live:          4748.702 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        380419.336 MiB
+
+After sweep 113: ,ϵ=0.003787644546560613, time cost: 1273.3920621871948s, expotential_time: 1139.3406255245209ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.224685424338123e-10,).
+
+GC live:          5423.225 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        369360.016 MiB
+
+After sweep 114: ,ϵ=0.003801788243496063, time cost: 1240.4793651103973s, expotential_time: 1114.716994524002ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2240816218997586e-10,).
+
+GC live:          4886.425 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        380352.535 MiB
+
+After sweep 115: ,ϵ=0.003815297419038153, time cost: 1215.5774381160736s, expotential_time: 1085.9186313152313ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.2182732339525003e-10,).
+
+GC live:          5249.835 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        369650.652 MiB
+
+After sweep 116: ,ϵ=0.0038311495445139216, time cost: 1270.2182199954987s, expotential_time: 1138.4185745716095ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.206684441563144e-10,).
+
+GC live:          5156.578 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        384920.695 MiB
+
+After sweep 117: ,ϵ=0.003850147477254997, time cost: 1345.0248439311981s, expotential_time: 1198.0099744796753ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.192331983045565e-10,).
+
+GC live:          4875.792 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        370007.906 MiB
+
+After sweep 118: ,ϵ=0.003866807782910339, time cost: 1316.0964000225067s, expotential_time: 1171.3463532924652ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1771897419640512e-10,).
+
+GC live:          5281.820 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        370641.012 MiB
+
+After sweep 119: ,ϵ=0.003882957231894268, time cost: 1278.9008491039276s, expotential_time: 1131.8488805294037ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1618162906071504e-10,).
+
+GC live:          5284.027 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        371179.551 MiB
+
+After sweep 120: ,ϵ=0.0038982783589539714, time cost: 1351.6280028820038s, expotential_time: 1195.7443985939026ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1462356330017773e-10,).
+
+GC live:          4818.452 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        370069.547 MiB
+
+After sweep 121: ,ϵ=0.003909131950633857, time cost: 1306.9716439247131s, expotential_time: 1166.2335958480835ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1328940932932894e-10,).
+
+GC live:          5141.583 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        369551.465 MiB
+
+After sweep 122: ,ϵ=0.003923821577030828, time cost: 1245.885321855545s, expotential_time: 1110.5824649333954ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1247548846736758e-10,).
+
+GC live:          5178.336 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        369716.727 MiB
+
+After sweep 123: ,ϵ=0.0039428504934778735, time cost: 1316.720537185669s, expotential_time: 1176.699167251587ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1210690189576246e-10,).
+
+GC live:          5530.149 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        370209.520 MiB
+
+After sweep 124: ,ϵ=0.003957535465017121, time cost: 1183.3886880874634s, expotential_time: 1067.7602105140686ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.118217717666062e-10,).
+
+GC live:          5598.201 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        393252.035 MiB
+
+After sweep 125: ,ϵ=0.003970882787442562, time cost: 1242.9875769615173s, expotential_time: 1111.3177998065948ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1130697856399726e-10,).
+
+GC live:          4930.539 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        366686.824 MiB
+
+After sweep 126: ,ϵ=0.003987352151406764, time cost: 1226.879565000534s, expotential_time: 1098.7673852443695ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.1044221434976318e-10,).
+
+GC live:          5515.358 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        383684.852 MiB
+
+After sweep 127: ,ϵ=0.0040061492974011945, time cost: 1238.8392679691315s, expotential_time: 1106.4790678024292ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0948489197310298e-10,).
+
+GC live:          5590.607 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        370833.113 MiB
+
+After sweep 128: ,ϵ=0.004029408167895383, time cost: 1285.7591800689697s, expotential_time: 1143.844188451767ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0862846815316892e-10,).
+
+GC live:          5442.487 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368358.281 MiB
+
+After sweep 129: ,ϵ=0.0040555936713745945, time cost: 1267.1226677894592s, expotential_time: 1126.2871210575104ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0781955329715407e-10,).
+
+GC live:          5141.919 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        367712.762 MiB
+
+After sweep 130: ,ϵ=0.004077602037022617, time cost: 1273.1263029575348s, expotential_time: 1135.6928932666779ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0703957773278061e-10,).
+
+GC live:          4847.919 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        367589.449 MiB
+
+After sweep 131: ,ϵ=0.004090913577008861, time cost: 1214.7322511672974s, expotential_time: 1085.4245131015778ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0612284260557575e-10,).
+
+GC live:          5067.780 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        367826.988 MiB
+
+After sweep 132: ,ϵ=0.00409885220306231, time cost: 1290.4790890216827s, expotential_time: 1149.3968832492828ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0494187721932983e-10,).
+
+GC live:          5800.536 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368508.703 MiB
+
+After sweep 133: ,ϵ=0.004104536701361587, time cost: 1371.9905610084534s, expotential_time: 1224.7092118263245ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0363329154386319e-10,).
+
+GC live:          5782.140 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368870.293 MiB
+
+After sweep 134: ,ϵ=0.004110625912179574, time cost: 1322.7185509204865s, expotential_time: 1183.1550595760345ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0229707778107215e-10,).
+
+GC live:          5511.854 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368394.527 MiB
+
+After sweep 135: ,ϵ=0.004122066127728581, time cost: 1338.7503201961517s, expotential_time: 1189.2168989181519ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0127008244028128e-10,).
+
+GC live:          5648.760 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368240.395 MiB
+
+After sweep 136: ,ϵ=0.0041395995363177635, time cost: 1281.522420167923s, expotential_time: 1139.4508366584778ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0100126965686374e-10,).
+
+GC live:          5274.759 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368836.074 MiB
+
+After sweep 137: ,ϵ=0.004156968263077855, time cost: 1328.8021988868713s, expotential_time: 1186.0644166469574ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0113801083972554e-10,).
+
+GC live:          5656.079 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        368650.895 MiB
+
+After sweep 138: ,ϵ=0.004169917885333512, time cost: 1320.1847610473633s, expotential_time: 1173.74835896492ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0094322398760152e-10,).
+
+GC live:          5526.478 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        385978.273 MiB
+
+After sweep 139: ,ϵ=0.004179681260245228, time cost: 1331.656415939331s, expotential_time: 1183.9196636676788ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.0011014340388691e-10,).
+
+GC live:          5039.487 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        369533.781 MiB
+
+After sweep 140: ,ϵ=0.004188099360152846, time cost: 1261.251564025879s, expotential_time: 1133.281982421875ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.888706663629472e-11,).
+
+GC live:          5154.740 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        415144.969 MiB
+
+After sweep 141: ,ϵ=0.004196447688247482, time cost: 1220.9424381256104s, expotential_time: 1091.0803816318512ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.767377186391448e-11,).
+
+GC live:          5749.576 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        415411.102 MiB
+
+After sweep 142: ,ϵ=0.0042061193549572514, time cost: 1032.1081359386444s, expotential_time: 935.4898829460144ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.666371072265297e-11,).
+
+GC live:          5225.842 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414836.949 MiB
+
+After sweep 143: ,ϵ=0.004216025053928942, time cost: 970.5334930419922s, expotential_time: 880.0580847263336ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.586778829399844e-11,).
+
+GC live:          5870.919 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414242.320 MiB
+
+After sweep 144: ,ϵ=0.004222732532062725, time cost: 1034.004642009735s, expotential_time: 938.2601482868195ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.515295103740087e-11,).
+
+GC live:          5818.815 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414329.188 MiB
+
+After sweep 145: ,ϵ=0.004230272774100312, time cost: 1098.9776849746704s, expotential_time: 990.3427748680115ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.44237818986957e-11,).
+
+GC live:          5870.754 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413889.555 MiB
+
+After sweep 146: ,ϵ=0.004237055916636843, time cost: 1266.1198899745941s, expotential_time: 1135.0815796852112ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.357053304039645e-11,).
+
+GC live:          5818.645 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414496.691 MiB
+
+After sweep 147: ,ϵ=0.004244009005315334, time cost: 1133.1918640136719s, expotential_time: 1020.3855576515198ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.240731331210323e-11,).
+
+GC live:          5169.107 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414077.703 MiB
+
+After sweep 148: ,ϵ=0.004251807415469851, time cost: 1027.0413072109222s, expotential_time: 930.5843770503998ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (9.09925219591958e-11,).
+
+GC live:          4931.513 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414045.250 MiB
+
+After sweep 149: ,ϵ=0.004261640983999437, time cost: 1056.9675359725952s, expotential_time: 955.7602367401123ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.965851293034243e-11,).
+
+GC live:          5539.985 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414884.648 MiB
+
+After sweep 150: ,ϵ=0.004275887877781588, time cost: 1118.587131023407s, expotential_time: 1008.2233068943024ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.884899528163618e-11,).
+
+GC live:          5252.734 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414339.672 MiB
+
+After sweep 151: ,ϵ=0.004284426065026666, time cost: 1127.174362897873s, expotential_time: 1014.7305455207825ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.865013565334033e-11,).
+
+GC live:          5128.693 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414931.926 MiB
+
+After sweep 152: ,ϵ=0.004285513595821825, time cost: 875.1670529842377s, expotential_time: 805.4446747303009ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.864916931132866e-11,).
+
+GC live:          5340.155 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413907.941 MiB
+
+After sweep 153: ,ϵ=0.004286488468900693, time cost: 1146.2574090957642s, expotential_time: 1032.0303297042847ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.865828250638403e-11,).
+
+GC live:          5653.683 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414004.141 MiB
+
+After sweep 154: ,ϵ=0.004292905787711668, time cost: 1239.5086929798126s, expotential_time: 1108.5346632003784ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.860206586987326e-11,).
+
+GC live:          5591.439 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413844.078 MiB
+
+After sweep 155: ,ϵ=0.004302709229456514, time cost: 1328.9568800926208s, expotential_time: 1191.738891839981ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.824994696784583e-11,).
+
+GC live:          5811.184 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413869.789 MiB
+
+After sweep 156: ,ϵ=0.004312850751155383, time cost: 1053.4936800003052s, expotential_time: 949.0131018161774ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.73785831578726e-11,).
+
+GC live:          5184.735 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413977.172 MiB
+
+After sweep 157: ,ϵ=0.004320291612782886, time cost: 1004.4723370075226s, expotential_time: 906.9579479694366ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.605571062055232e-11,).
+
+GC live:          5658.488 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413736.836 MiB
+
+After sweep 158: ,ϵ=0.004322475728680401, time cost: 1005.0974290370941s, expotential_time: 909.5142750740051ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.476715980246679e-11,).
+
+GC live:          5242.258 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414463.629 MiB
+
+After sweep 159: ,ϵ=0.004320945222741675, time cost: 1145.3313570022583s, expotential_time: 1029.43470621109ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.393300278604812e-11,).
+
+GC live:          5137.126 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414313.652 MiB
+
+After sweep 160: ,ϵ=0.004321461561718048, time cost: 1160.7803530693054s, expotential_time: 1044.7266750335693ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.347364414571684e-11,).
+
+GC live:          5702.268 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413280.402 MiB
+
+After sweep 161: ,ϵ=0.004326834430100421, time cost: 1080.3444499969482s, expotential_time: 974.8804624080658ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.298363355277844e-11,).
+
+GC live:          5782.669 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413654.879 MiB
+
+After sweep 162: ,ϵ=0.004333423445517206, time cost: 1141.4535601139069s, expotential_time: 1026.850103855133ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.218997181185459e-11,).
+
+GC live:          5364.418 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413640.883 MiB
+
+After sweep 163: ,ϵ=0.004340187193774214, time cost: 1132.992369890213s, expotential_time: 1022.877096414566ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.117820957334035e-11,).
+
+GC live:          5532.274 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        415187.961 MiB
+
+After sweep 164: ,ϵ=0.004348105674266763, time cost: 1093.202808856964s, expotential_time: 982.2432429790497ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (8.027305558377798e-11,).
+
+GC live:          5534.487 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        413652.234 MiB
+
+After sweep 165: ,ϵ=0.004354442324107055, time cost: 1027.9285221099854s, expotential_time: 929.8014750480652ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.96701019348033e-11,).
+
+GC live:          5536.833 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414187.781 MiB
+
+After sweep 166: ,ϵ=0.004357572262009417, time cost: 1082.2900819778442s, expotential_time: 978.0303342342377ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.927745874248712e-11,).
+
+GC live:          5766.494 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414228.555 MiB
+
+After sweep 167: ,ϵ=0.004359946794117779, time cost: 1121.9162139892578s, expotential_time: 1009.3530490398407ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.897779225096182e-11,).
+
+GC live:          5463.948 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414098.688 MiB
+
+After sweep 168: ,ϵ=0.0043636634385778115, time cost: 1167.1705379486084s, expotential_time: 1047.41525888443ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.868175159245374e-11,).
+
+GC live:          5657.347 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414408.914 MiB
+
+After sweep 169: ,ϵ=0.004368114720920455, time cost: 1078.8523139953613s, expotential_time: 978.0857968330383ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.830658858312283e-11,).
+
+GC live:          5272.173 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414379.723 MiB
+
+After sweep 170: ,ϵ=0.004370269507586091, time cost: 1105.9406518936157s, expotential_time: 1003.7666888237ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.788682698439344e-11,).
+
+GC live:          5777.711 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414216.828 MiB
+
+After sweep 171: ,ϵ=0.004368437628836674, time cost: 1052.705003976822s, expotential_time: 952.3340075016022ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.748882041710842e-11,).
+
+GC live:          5786.649 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414062.848 MiB
+
+After sweep 172: ,ϵ=0.0043650572136742505, time cost: 912.6931178569794s, expotential_time: 834.9672918319702ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.700442237221301e-11,).
+
+GC live:          5450.470 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        414942.020 MiB
+
+After sweep 173: ,ϵ=0.0043627204191580594, time cost: 984.2524030208588s, expotential_time: 897.9174683094025ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.633693111675985e-11,).
+
+GC live:          5448.260 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418025.836 MiB
+
+After sweep 174: ,ϵ=0.004368990530585136, time cost: 888.0630021095276s, expotential_time: 811.0947666168213ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.552463520716075e-11,).
+
+GC live:          5950.475 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418379.625 MiB
+
+After sweep 175: ,ϵ=0.004377246764307922, time cost: 954.4322309494019s, expotential_time: 871.0908982753754ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.463691208548348e-11,).
+
+GC live:          5535.814 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418965.125 MiB
+
+After sweep 176: ,ϵ=0.004382389979652441, time cost: 1131.2178719043732s, expotential_time: 1022.0039110183716ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.373696236620161e-11,).
+
+GC live:          5712.785 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417172.992 MiB
+
+After sweep 177: ,ϵ=0.00438493354091222, time cost: 1141.5448229312897s, expotential_time: 1028.950124502182ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.287115973006813e-11,).
+
+GC live:          5362.416 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418864.062 MiB
+
+After sweep 178: ,ϵ=0.004385296618991752, time cost: 1111.2754180431366s, expotential_time: 1002.2882678508759ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.210267027332404e-11,).
+
+GC live:          5243.794 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417479.547 MiB
+
+After sweep 179: ,ϵ=0.004388798501722537, time cost: 966.4982631206512s, expotential_time: 882.0016267299652ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.143833699504062e-11,).
+
+GC live:          5711.997 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418455.180 MiB
+
+After sweep 180: ,ϵ=0.004390779572896325, time cost: 1045.2653629779816s, expotential_time: 948.8717436790466ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.079002593724519e-11,).
+
+GC live:          5293.699 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418031.777 MiB
+
+After sweep 181: ,ϵ=0.004391038433360638, time cost: 1256.0072920322418s, expotential_time: 1132.024899482727ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (7.018587535527977e-11,).
+
+GC live:          5371.365 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417929.969 MiB
+
+After sweep 182: ,ϵ=0.004393570421194313, time cost: 1053.020346879959s, expotential_time: 952.5995335578918ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.981072163706093e-11,).
+
+GC live:          5244.453 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417157.117 MiB
+
+After sweep 183: ,ϵ=0.004398508459670939, time cost: 1048.5220918655396s, expotential_time: 948.8475658893585ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.967550261305908e-11,).
+
+GC live:          5514.309 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418540.758 MiB
+
+After sweep 184: ,ϵ=0.0043990887387449626, time cost: 1283.9507238864899s, expotential_time: 1146.5048153400421ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.947343938412362e-11,).
+
+GC live:          5905.371 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417763.605 MiB
+
+After sweep 185: ,ϵ=0.004390844630550785, time cost: 1067.0933248996735s, expotential_time: 964.8618052005768ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.914928386406948e-11,).
+
+GC live:          5251.643 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418671.395 MiB
+
+After sweep 186: ,ϵ=0.004377832138215242, time cost: 1069.3259348869324s, expotential_time: 968.0490708351135ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.894319785498169e-11,).
+
+GC live:          5389.987 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417846.133 MiB
+
+After sweep 187: ,ϵ=0.004379461153012068, time cost: 1153.7625617980957s, expotential_time: 1040.2825527191162ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.87521351525516e-11,).
+
+GC live:          5727.883 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418527.492 MiB
+
+After sweep 188: ,ϵ=0.004383021274448871, time cost: 1137.0401270389557s, expotential_time: 1025.0444581508636ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.831979632755216e-11,).
+
+GC live:          5388.970 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418077.492 MiB
+
+After sweep 189: ,ϵ=0.004387441875709653, time cost: 1095.3017790317535s, expotential_time: 987.5350251197815ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.766420957573284e-11,).
+
+GC live:          5574.107 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417771.129 MiB
+
+After sweep 190: ,ϵ=0.004390571306396065, time cost: 1119.6406409740448s, expotential_time: 1005.4502167701721ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.696472131725764e-11,).
+
+GC live:          5290.780 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417917.871 MiB
+
+After sweep 191: ,ϵ=0.0043869523136215996, time cost: 1045.0810980796814s, expotential_time: 946.2593505382538ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.638897374349042e-11,).
+
+GC live:          5317.674 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417424.141 MiB
+
+After sweep 192: ,ϵ=0.004377447834373807, time cost: 1030.716127872467s, expotential_time: 934.4557275772095ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.602889090069601e-11,).
+
+GC live:          5652.145 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417627.012 MiB
+
+After sweep 193: ,ϵ=0.004373947357173507, time cost: 1212.3486859798431s, expotential_time: 1092.726096868515ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.579850489965568e-11,).
+
+GC live:          5448.845 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        417372.488 MiB
+
+After sweep 194: ,ϵ=0.004379252810620815, time cost: 1121.8920078277588s, expotential_time: 1006.4043560028076ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.554828785162833e-11,).
+
+GC live:          5822.856 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        418081.465 MiB
+
+After sweep 195: ,ϵ=0.004379576334460941, time cost: 1076.5677678585052s, expotential_time: 965.731696844101ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.526654805778663e-11,).
+
+GC live:          5122.826 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421182.957 MiB
+
+After sweep 196: ,ϵ=0.004385149784698263, time cost: 1030.306531906128s, expotential_time: 923.5208821296692ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.495096825465893e-11,).
+
+GC live:          5699.172 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        420850.543 MiB
+
+After sweep 197: ,ϵ=0.004389960776415835, time cost: 959.8530449867249s, expotential_time: 871.761910200119ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.465110796306249e-11,).
+
+GC live:          5202.483 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421010.707 MiB
+
+After sweep 198: ,ϵ=0.004388205144147656, time cost: 955.973060131073s, expotential_time: 866.6918132305145ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.443619795176786e-11,).
+
+GC live:          5691.865 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        420985.516 MiB
+
+After sweep 199: ,ϵ=0.0043781039292401834, time cost: 854.6926050186157s, expotential_time: 783.932187795639ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.425264760057007e-11,).
+
+GC live:          5600.074 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421441.531 MiB
+
+After sweep 200: ,ϵ=0.004367234750470183, time cost: 772.6714360713959s, expotential_time: 710.6521563529968ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.405202039950036e-11,).
+
+GC live:          5428.522 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421223.703 MiB
+
+After sweep 201: ,ϵ=0.00436383511647425, time cost: 824.8038640022278s, expotential_time: 757.9991402626038ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.379611723311196e-11,).
+
+GC live:          5516.464 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421134.766 MiB
+
+After sweep 202: ,ϵ=0.00436814531286935, time cost: 996.7675321102142s, expotential_time: 904.6094651222229ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.340409132174066e-11,).
+
+GC live:          5522.715 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421711.336 MiB
+
+After sweep 203: ,ϵ=0.0043745586574111895, time cost: 822.5933609008789s, expotential_time: 754.4492497444153ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.284823440374645e-11,).
+
+GC live:          5520.894 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421050.168 MiB
+
+After sweep 204: ,ϵ=0.004379257062218406, time cost: 785.9093191623688s, expotential_time: 723.2388541698456ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.222041166227284e-11,).
+
+GC live:          5545.100 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421524.230 MiB
+
+After sweep 205: ,ϵ=0.0043817555842120505, time cost: 781.1314680576324s, expotential_time: 719.5780432224274ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.16206489903984e-11,).
+
+GC live:          5706.327 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        420678.109 MiB
+
+After sweep 206: ,ϵ=0.00438235331494549, time cost: 784.3891279697418s, expotential_time: 724.0024561882019ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.106452028486969e-11,).
+
+GC live:          5525.560 MiB
+JIT:                13.745 MiB
+Max. RSS:         8818.102 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421069.699 MiB
+
+After sweep 207: ,ϵ=0.004379653689814416, time cost: 776.4154469966888s, expotential_time: 716.1896281242371ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.062302945200449e-11,).
+
+GC live:          5192.470 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421404.977 MiB
+
+After sweep 208: ,ϵ=0.004370801835625063, time cost: 757.0837919712067s, expotential_time: 698.3903276920319ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.037222998790671e-11,).
+
+GC live:          5547.590 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421001.629 MiB
+
+After sweep 209: ,ϵ=0.004356502941490124, time cost: 791.444904088974s, expotential_time: 730.4899232387543ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.022960302480757e-11,).
+
+GC live:          5111.372 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421408.367 MiB
+
+After sweep 210: ,ϵ=0.004344145787375454, time cost: 813.9353079795837s, expotential_time: 747.335000038147ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (6.007791932342266e-11,).
+
+GC live:          5426.654 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        420875.516 MiB
+
+After sweep 211: ,ϵ=0.004339847833997622, time cost: 762.8935358524323s, expotential_time: 704.8980894088745ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.986439971063769e-11,).
+
+GC live:          5711.725 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421134.645 MiB
+
+After sweep 212: ,ϵ=0.004341493172865419, time cost: 790.7468550205231s, expotential_time: 728.6807503700256ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.956947435222935e-11,).
+
+GC live:          5060.735 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        420740.824 MiB
+
+After sweep 213: ,ϵ=0.004344163674769319, time cost: 797.7745308876038s, expotential_time: 734.9953246116638ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.919461538488627e-11,).
+
+GC live:          5429.413 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        420973.453 MiB
+
+After sweep 214: ,ϵ=0.004344782893139659, time cost: 804.681590795517s, expotential_time: 741.180623292923ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.874881937132369e-11,).
+
+GC live:          5815.917 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421555.840 MiB
+
+After sweep 215: ,ϵ=0.004341562704918768, time cost: 765.7191288471222s, expotential_time: 707.3426296710968ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.82464640457671e-11,).
+
+GC live:          5654.174 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        421125.250 MiB
+
+After sweep 216: ,ϵ=0.004335426184310032, time cost: 810.3512859344482s, expotential_time: 740.554069519043ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.780134114118947e-11,).
+
+GC live:          5677.012 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424687.215 MiB
+
+After sweep 217: ,ϵ=0.004328458657171838, time cost: 1086.8371140956879s, expotential_time: 972.6129779815674ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.7530964034819284e-11,).
+
+GC live:          5749.489 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424689.977 MiB
+
+After sweep 218: ,ϵ=0.0043211459000350606, time cost: 1024.011323928833s, expotential_time: 914.3894996643066ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.736963819778257e-11,).
+
+GC live:          5799.238 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425143.652 MiB
+
+After sweep 219: ,ϵ=0.004311699269194171, time cost: 1142.6934020519257s, expotential_time: 1016.805478811264ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.7198888928131704e-11,).
+
+GC live:          5801.281 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424901.730 MiB
+
+After sweep 220: ,ϵ=0.004299532736444435, time cost: 1006.1141390800476s, expotential_time: 905.7620186805725ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.698664906433839e-11,).
+
+GC live:          5133.095 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425173.348 MiB
+
+After sweep 221: ,ϵ=0.004289379542145618, time cost: 927.2653329372406s, expotential_time: 837.9268925189972ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.674879750779404e-11,).
+
+GC live:          5654.031 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424875.492 MiB
+
+After sweep 222: ,ϵ=0.004285754844016618, time cost: 1053.529905796051s, expotential_time: 940.6820690631866ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.6486741503316684e-11,).
+
+GC live:          5549.455 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425591.324 MiB
+
+After sweep 223: ,ϵ=0.004286524853261072, time cost: 1059.8324420452118s, expotential_time: 947.1110098361969ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.62412980588428e-11,).
+
+GC live:          5170.717 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424903.168 MiB
+
+After sweep 224: ,ϵ=0.004286472564074876, time cost: 1188.4864630699158s, expotential_time: 1060.1743738651276ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.605524768040524e-11,).
+
+GC live:          5295.336 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424773.922 MiB
+
+After sweep 225: ,ϵ=0.00428487246817219, time cost: 866.980731010437s, expotential_time: 788.8798460960388ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.589133420920014e-11,).
+
+GC live:          5529.149 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424685.652 MiB
+
+After sweep 226: ,ϵ=0.004282446338324481, time cost: 726.681116104126s, expotential_time: 668.4780061244965ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.5706403987788455e-11,).
+
+GC live:          4968.683 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424697.219 MiB
+
+After sweep 227: ,ϵ=0.004278024597090767, time cost: 757.5479769706726s, expotential_time: 696.014349937439ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.548497916368576e-11,).
+
+GC live:          4978.904 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425035.559 MiB
+
+After sweep 228: ,ϵ=0.0042722520560689765, time cost: 732.7178978919983s, expotential_time: 674.8379333019257ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.5158240761317886e-11,).
+
+GC live:          5660.987 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424868.320 MiB
+
+After sweep 229: ,ϵ=0.004266159382317866, time cost: 729.3789768218994s, expotential_time: 673.608514547348ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.475763626237551e-11,).
+
+GC live:          5398.084 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424704.410 MiB
+
+After sweep 230: ,ϵ=0.004258160286568975, time cost: 728.3317940235138s, expotential_time: 670.5621678829193ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.446806879974328e-11,).
+
+GC live:          5595.963 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424563.887 MiB
+
+After sweep 231: ,ϵ=0.004245218452790914, time cost: 839.529049873352s, expotential_time: 767.2328174114227ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.434163530322037e-11,).
+
+GC live:          5661.044 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425216.125 MiB
+
+After sweep 232: ,ϵ=0.004227387491464528, time cost: 946.6128599643707s, expotential_time: 858.056244134903ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.423903356356452e-11,).
+
+GC live:          5881.067 MiB
+JIT:                13.745 MiB
+Max. RSS:         8841.922 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424667.410 MiB
+
+After sweep 233: ,ϵ=0.004210625164690069, time cost: 858.2282829284668s, expotential_time: 782.009135723114ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.40704871476923e-11,).
+
+GC live:          5728.044 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424984.133 MiB
+
+After sweep 234: ,ϵ=0.004200470893463114, time cost: 722.3860130310059s, expotential_time: 663.8920938968658ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.3850534814427205e-11,).
+
+GC live:          5880.457 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424987.504 MiB
+
+After sweep 235: ,ϵ=0.004195474635430025, time cost: 732.3725829124451s, expotential_time: 674.8550155162811ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.358768765042269e-11,).
+
+GC live:          4998.423 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424821.430 MiB
+
+After sweep 236: ,ϵ=0.0041916639244470415, time cost: 729.3077960014343s, expotential_time: 670.9210214614868ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.329570882231024e-11,).
+
+GC live:          5316.979 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425285.203 MiB
+
+After sweep 237: ,ϵ=0.004187491166029578, time cost: 738.0631170272827s, expotential_time: 679.0878088474274ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.30041550354647e-11,).
+
+GC live:          5238.979 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424865.734 MiB
+
+After sweep 238: ,ϵ=0.004183283776820383, time cost: 738.9780309200287s, expotential_time: 681.9880001544952ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.270650601418538e-11,).
+
+GC live:          5825.084 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424647.852 MiB
+
+After sweep 239: ,ϵ=0.0041787471038817825, time cost: 732.3879668712616s, expotential_time: 676.0407190322876ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.237549304768157e-11,).
+
+GC live:          5793.445 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424719.980 MiB
+
+After sweep 240: ,ϵ=0.004171695681538079, time cost: 734.5985269546509s, expotential_time: 678.2019596099854ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.1982125114658493e-11,).
+
+GC live:          5793.000 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425317.750 MiB
+
+After sweep 241: ,ϵ=0.004163400321439957, time cost: 718.9625811576843s, expotential_time: 664.1178865432739ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.1536132874208034e-11,).
+
+GC live:          5631.806 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424647.348 MiB
+
+After sweep 242: ,ϵ=0.004157772619643622, time cost: 804.827917098999s, expotential_time: 735.7185351848602ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.1111995351932044e-11,).
+
+GC live:          5283.952 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425453.039 MiB
+
+After sweep 243: ,ϵ=0.004154703898707241, time cost: 977.8492529392242s, expotential_time: 882.70396900177ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.074348460358472e-11,).
+
+GC live:          5266.854 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425365.254 MiB
+
+After sweep 244: ,ϵ=0.004150445632327117, time cost: 1028.0704028606415s, expotential_time: 919.8760817050934ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.042913576015853e-11,).
+
+GC live:          5169.752 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425410.480 MiB
+
+After sweep 245: ,ϵ=0.0041428675976307805, time cost: 758.3690500259399s, expotential_time: 694.8970141410828ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.0224920938133895e-11,).
+
+GC live:          5200.719 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424681.496 MiB
+
+After sweep 246: ,ϵ=0.004132167168396126, time cost: 727.3857409954071s, expotential_time: 669.6334455013275ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.0147488665466286e-11,).
+
+GC live:          5768.419 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424971.516 MiB
+
+After sweep 247: ,ϵ=0.004120888306123684, time cost: 726.1601228713989s, expotential_time: 667.5673122406006ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (5.0068658289724955e-11,).
+
+GC live:          5299.064 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424501.867 MiB
+
+After sweep 248: ,ϵ=0.0041135075027135155, time cost: 736.2118420600891s, expotential_time: 677.1813995838165ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.98600976461206e-11,).
+
+GC live:          5129.689 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425048.605 MiB
+
+After sweep 249: ,ϵ=0.0041093688897701946, time cost: 723.8419649600983s, expotential_time: 666.5979719161987ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.9566029797695945e-11,).
+
+GC live:          5303.636 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424881.961 MiB
+
+After sweep 250: ,ϵ=0.004102557282073826, time cost: 827.7873649597168s, expotential_time: 753.0185077190399ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.92377927995349e-11,).
+
+GC live:          5097.529 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425046.656 MiB
+
+After sweep 251: ,ϵ=0.004090831108942681, time cost: 926.3685410022736s, expotential_time: 839.2346704006195ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.882963214362137e-11,).
+
+GC live:          5076.987 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425192.719 MiB
+
+After sweep 252: ,ϵ=0.0040785996107856205, time cost: 724.965873003006s, expotential_time: 665.9414610862732ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.838983342465614e-11,).
+
+GC live:          5428.876 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        425003.613 MiB
+
+After sweep 253: ,ϵ=0.004070486809820752, time cost: 927.3629329204559s, expotential_time: 837.3645741939545ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.8010817422374606e-11,).
+
+GC live:          5392.495 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        424918.430 MiB
+
+After sweep 254: ,ϵ=0.00406534337243797, time cost: 1621.0212199687958s, expotential_time: 1445.118902683258ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.771460128890451e-11,).
+
+GC live:          5765.315 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410862.270 MiB
+
+After sweep 255: ,ϵ=0.0040595903095427925, time cost: 1299.684231042862s, expotential_time: 1187.163917541504ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.7482148038272154e-11,).
+
+GC live:          5317.017 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410682.902 MiB
+
+After sweep 256: ,ϵ=0.004052541501702417, time cost: 880.5837478637695s, expotential_time: 813.7923579216003ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.7281792660635297e-11,).
+
+GC live:          5876.733 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410691.980 MiB
+
+After sweep 257: ,ϵ=0.004046519656487749, time cost: 914.1656839847565s, expotential_time: 844.3691303730011ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.7154464532869206e-11,).
+
+GC live:          6129.527 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410333.633 MiB
+
+After sweep 258: ,ϵ=0.004042306491635816, time cost: 878.8496689796448s, expotential_time: 813.6417396068573ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.708639580455242e-11,).
+
+GC live:          5876.697 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410830.488 MiB
+
+After sweep 259: ,ϵ=0.0040381169802920025, time cost: 893.9530310630798s, expotential_time: 827.8238101005554ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.699459187746448e-11,).
+
+GC live:          5635.520 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410189.215 MiB
+
+After sweep 260: ,ϵ=0.004031578791081183, time cost: 907.8819620609283s, expotential_time: 839.2951667308807ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.688367538211671e-11,).
+
+GC live:          6131.813 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410158.266 MiB
+
+After sweep 261: ,ϵ=0.004021218778248003, time cost: 899.4795479774475s, expotential_time: 827.289822101593ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.680206271289184e-11,).
+
+GC live:          6105.967 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410345.020 MiB
+
+After sweep 262: ,ϵ=0.004009517496538599, time cost: 1070.5962889194489s, expotential_time: 980.1515243053436ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.6665923423588274e-11,).
+
+GC live:          6136.248 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        411403.586 MiB
+
+After sweep 263: ,ϵ=0.003999913670835658, time cost: 896.3162820339203s, expotential_time: 823.4272859096527ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.6394649548047186e-11,).
+
+GC live:          5367.557 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410486.020 MiB
+
+After sweep 264: ,ϵ=0.00399379856163457, time cost: 1022.6227068901062s, expotential_time: 940.2824115753174ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.603734074400863e-11,).
+
+GC live:          6226.898 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410649.727 MiB
+
+After sweep 265: ,ϵ=0.003988485865098166, time cost: 1039.262768983841s, expotential_time: 952.085554599762ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.5648764076914636e-11,).
+
+GC live:          6229.089 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410423.031 MiB
+
+After sweep 266: ,ϵ=0.003978531727804803, time cost: 867.2748849391937s, expotential_time: 802.5555145740509ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.5281085907942415e-11,).
+
+GC live:          5677.313 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410249.527 MiB
+
+After sweep 267: ,ϵ=0.003963973928536351, time cost: 957.1122341156006s, expotential_time: 877.2163074016571ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.498771429335321e-11,).
+
+GC live:          5440.846 MiB
+JIT:                13.745 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410913.758 MiB
+
+After sweep 268: ,ϵ=0.003950282603386747, time cost: 927.4538900852203s, expotential_time: 854.9174110889435ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.477553855830235e-11,).
+
+GC live:          5589.430 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410744.238 MiB
+
+After sweep 269: ,ϵ=0.003939552490104807, time cost: 875.2597880363464s, expotential_time: 807.2035322189331ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.465890564338107e-11,).
+
+GC live:          6291.104 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410203.410 MiB
+
+After sweep 270: ,ϵ=0.0039303868743629355, time cost: 872.8173711299896s, expotential_time: 805.756838798523ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.457387846259691e-11,).
+
+GC live:          5155.017 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410770.773 MiB
+
+After sweep 271: ,ϵ=0.003923429661781512, time cost: 856.7569100856781s, expotential_time: 791.341142654419ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.4357936953278604e-11,).
+
+GC live:          5802.645 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410530.336 MiB
+
+After sweep 272: ,ϵ=0.00392074251202849, time cost: 940.1617441177368s, expotential_time: 862.6759712696075ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.395243060074108e-11,).
+
+GC live:          5664.755 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410421.277 MiB
+
+After sweep 273: ,ϵ=0.00392072726323993, time cost: 1008.3545808792114s, expotential_time: 926.558714389801ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.3471305491625824e-11,).
+
+GC live:          6294.189 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410048.801 MiB
+
+After sweep 274: ,ϵ=0.003919244970496949, time cost: 887.9424140453339s, expotential_time: 821.132132768631ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.3016945165300023e-11,).
+
+GC live:          6067.995 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410264.871 MiB
+
+After sweep 275: ,ϵ=0.003914634520153092, time cost: 846.345311164856s, expotential_time: 782.2393157482147ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.26079662664612e-11,).
+
+GC live:          5436.280 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410674.223 MiB
+
+After sweep 276: ,ϵ=0.003907177971072745, time cost: 922.2614960670471s, expotential_time: 849.4210221767426ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.229466275725547e-11,).
+
+GC live:          5817.715 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        411274.543 MiB
+
+After sweep 277: ,ϵ=0.003896070641509876, time cost: 1036.023764848709s, expotential_time: 949.4942157268524ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.216235821799576e-11,).
+
+GC live:          6052.583 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410261.449 MiB
+
+After sweep 278: ,ϵ=0.003881173550881399, time cost: 1087.5027029514313s, expotential_time: 994.7156794071198ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.216420372545365e-11,).
+
+GC live:          6206.308 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410407.316 MiB
+
+After sweep 279: ,ϵ=0.0038652854771415585, time cost: 1107.6547451019287s, expotential_time: 1014.4065210819244ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.21854355683645e-11,).
+
+GC live:          5702.718 MiB
+JIT:                13.746 MiB
+Max. RSS:         8850.957 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410826.676 MiB
+
+After sweep 280: ,ϵ=0.0038531465295113393, time cost: 992.6135728359222s, expotential_time: 914.6321475505829ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.215358487342138e-11,).
+
+GC live:          6112.337 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        409990.559 MiB
+
+After sweep 281: ,ϵ=0.003848497738556369, time cost: 896.7319219112396s, expotential_time: 828.111160993576ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.204053663501135e-11,).
+
+GC live:          6312.209 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410131.988 MiB
+
+After sweep 282: ,ϵ=0.0038504254574580625, time cost: 862.0761110782623s, expotential_time: 797.4166302680969ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.1827863226076106e-11,).
+
+GC live:          5951.931 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410478.578 MiB
+
+After sweep 283: ,ϵ=0.0038533022259438056, time cost: 867.8938031196594s, expotential_time: 805.3388721942902ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.146403786361206e-11,).
+
+GC live:          5715.873 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410277.672 MiB
+
+After sweep 284: ,ϵ=0.0038495569625917017, time cost: 851.2448019981384s, expotential_time: 787.2854554653168ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.0966039597854083e-11,).
+
+GC live:          6006.877 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410650.789 MiB
+
+After sweep 285: ,ϵ=0.0038354572300760073, time cost: 850.6015830039978s, expotential_time: 786.5203824043274ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.045423255434689e-11,).
+
+GC live:          6128.356 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410400.004 MiB
+
+After sweep 286: ,ϵ=0.0038154980681032622, time cost: 1030.1251921653748s, expotential_time: 945.3516449928284ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (4.003217237747545e-11,).
+
+GC live:          6257.951 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410590.699 MiB
+
+After sweep 287: ,ϵ=0.0037942177226910675, time cost: 976.0704407691956s, expotential_time: 896.9938125610352ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.9750011129415216e-11,).
+
+GC live:          5914.598 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410473.320 MiB
+
+After sweep 288: ,ϵ=0.003771491192347172, time cost: 981.3841021060944s, expotential_time: 903.4554057121277ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.9561154879643196e-11,).
+
+GC live:          6257.891 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410799.633 MiB
+
+After sweep 289: ,ϵ=0.0037494817942158496, time cost: 925.4530529975891s, expotential_time: 853.8595201969147ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.940007522406586e-11,).
+
+GC live:          6066.497 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410479.820 MiB
+
+After sweep 290: ,ϵ=0.0037318893207339003, time cost: 901.2785580158234s, expotential_time: 829.3211255073547ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.924346660632174e-11,).
+
+GC live:          5526.072 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410238.551 MiB
+
+After sweep 291: ,ϵ=0.003720057610578002, time cost: 886.9615449905396s, expotential_time: 817.2788283824921ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.914435156310745e-11,).
+
+GC live:          5748.676 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410479.031 MiB
+
+After sweep 292: ,ϵ=0.003714904976524842, time cost: 916.4522199630737s, expotential_time: 845.3795816898346ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.914841643426002e-11,).
+
+GC live:          5528.646 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410572.539 MiB
+
+After sweep 293: ,ϵ=0.0037147431840663667, time cost: 905.473953962326s, expotential_time: 833.6678664684296ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.915424557794332e-11,).
+
+GC live:          6050.553 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410891.547 MiB
+
+After sweep 294: ,ϵ=0.003714052634820704, time cost: 872.5108959674835s, expotential_time: 805.068764925003ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.901140751541757e-11,).
+
+GC live:          5686.763 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410569.988 MiB
+
+After sweep 295: ,ϵ=0.003712293469423127, time cost: 937.9706070423126s, expotential_time: 861.4880092144012ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.873813590806793e-11,).
+
+GC live:          6332.421 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410350.051 MiB
+
+After sweep 296: ,ϵ=0.0037114020717267646, time cost: 896.284747838974s, expotential_time: 824.6363294124603ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.845085068419012e-11,).
+
+GC live:          5782.533 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410228.652 MiB
+
+After sweep 297: ,ϵ=0.0037073122152458185, time cost: 937.8544189929962s, expotential_time: 860.7308099269867ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.815463097498698e-11,).
+
+GC live:          6057.071 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410127.891 MiB
+
+After sweep 298: ,ϵ=0.0036685256966823877, time cost: 911.6402559280396s, expotential_time: 839.1105682849884ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.7890656114312175e-11,).
+
+GC live:          5521.304 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410171.172 MiB
+
+After sweep 299: ,ϵ=0.0036575526718649874, time cost: 946.541738986969s, expotential_time: 868.4625074863434ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.777001789631441e-11,).
+
+GC live:          5239.670 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410881.078 MiB
+
+After sweep 300: ,ϵ=0.0036460750766174623, time cost: 918.5074789524078s, expotential_time: 846.8956878185272ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.770668598409903e-11,).
+
+GC live:          6014.077 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410487.543 MiB
+
+After sweep 301: ,ϵ=0.0036360493630251543, time cost: 978.6336982250214s, expotential_time: 897.3501286506653ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.758299786222772e-11,).
+
+GC live:          6105.963 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        409967.023 MiB
+
+After sweep 302: ,ϵ=0.0036285415598174614, time cost: 1066.1715581417084s, expotential_time: 973.5718605518341ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.7423497840784245e-11,).
+
+GC live:          5644.600 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410687.203 MiB
+
+After sweep 303: ,ϵ=0.0036237781890541315, time cost: 1079.089756011963s, expotential_time: 986.0971703529358ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.722635179873098e-11,).
+
+GC live:          5702.625 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410585.988 MiB
+
+After sweep 304: ,ϵ=0.003619878779206149, time cost: 1055.4460310935974s, expotential_time: 964.751932144165ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.699537157971944e-11,).
+
+GC live:          5254.781 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410458.355 MiB
+
+After sweep 305: ,ϵ=0.0036151441264958184, time cost: 1015.9830520153046s, expotential_time: 932.5494649410248ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.676265683410283e-11,).
+
+GC live:          5257.277 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410550.148 MiB
+
+After sweep 306: ,ϵ=0.003608811444112007, time cost: 1036.2840468883514s, expotential_time: 947.0818243026733ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.6501669066277256e-11,).
+
+GC live:          5352.116 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410312.328 MiB
+
+After sweep 307: ,ϵ=0.0035982980309682226, time cost: 898.0261270999908s, expotential_time: 828.2843635082245ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.619059177946438e-11,).
+
+GC live:          5521.483 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410476.516 MiB
+
+After sweep 308: ,ϵ=0.003582883983507804, time cost: 868.8763799667358s, expotential_time: 800.783435344696ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.583910240456278e-11,).
+
+GC live:          6301.489 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410658.812 MiB
+
+After sweep 309: ,ϵ=0.003567643448965555, time cost: 987.9653408527374s, expotential_time: 905.0588572025299ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.5408361843032464e-11,).
+
+GC live:          5453.287 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410524.098 MiB
+
+After sweep 310: ,ϵ=0.003556851308347709, time cost: 968.49347615242s, expotential_time: 891.8685467243195ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.4934069061350815e-11,).
+
+GC live:          5721.684 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410433.367 MiB
+
+After sweep 311: ,ϵ=0.0035506558216183795, time cost: 1002.6034948825836s, expotential_time: 920.7925689220428ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.4586947519288836e-11,).
+
+GC live:          6115.106 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410190.574 MiB
+
+After sweep 312: ,ϵ=0.003547224982970091, time cost: 962.9973611831665s, expotential_time: 885.4168314933777ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.4428329647895324e-11,).
+
+GC live:          6002.047 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410513.180 MiB
+
+After sweep 313: ,ϵ=0.003544066334089202, time cost: 900.8546650409698s, expotential_time: 831.2524774074554ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.435751637578977e-11,).
+
+GC live:          5462.299 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410528.949 MiB
+
+After sweep 314: ,ϵ=0.003539566550848216, time cost: 970.3936948776245s, expotential_time: 888.7575027942657ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.433703354240052e-11,).
+
+GC live:          5821.670 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410805.902 MiB
+
+After sweep 315: ,ϵ=0.0035344976013144047, time cost: 921.8296692371368s, expotential_time: 849.9447906017303ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.430032193407363e-11,).
+
+GC live:          6008.365 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410417.531 MiB
+
+After sweep 316: ,ϵ=0.0035296795474181824, time cost: 959.0034041404724s, expotential_time: 882.0192911624908ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.4137746973061076e-11,).
+
+GC live:          5444.037 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410271.852 MiB
+
+After sweep 317: ,ϵ=0.0035210236654952803, time cost: 916.1664891242981s, expotential_time: 845.620185136795ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.3849811876112674e-11,).
+
+GC live:          5707.985 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410198.574 MiB
+
+After sweep 318: ,ϵ=0.003506479559287894, time cost: 922.9737958908081s, expotential_time: 849.2523493766785ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.3472028257526653e-11,).
+
+GC live:          5734.734 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410510.852 MiB
+
+After sweep 319: ,ϵ=0.003492083604148409, time cost: 885.6956150531769s, expotential_time: 818.8704047203064ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.3015827809803074e-11,).
+
+GC live:          6018.965 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410328.711 MiB
+
+After sweep 320: ,ϵ=0.003481635958940836, time cost: 1057.1687920093536s, expotential_time: 964.1326162815094ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.257490046884994e-11,).
+
+GC live:          5589.233 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410697.660 MiB
+
+After sweep 321: ,ϵ=0.0034715460483551175, time cost: 1007.0811369419098s, expotential_time: 924.7371771335602ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.222106795266597e-11,).
+
+GC live:          5781.737 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410551.262 MiB
+
+After sweep 322: ,ϵ=0.0034598769078803614, time cost: 925.266587972641s, expotential_time: 851.8852100372314ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.18836843271119e-11,).
+
+GC live:          5710.406 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410315.922 MiB
+
+After sweep 323: ,ϵ=0.003448030896317095, time cost: 924.6581420898438s, expotential_time: 853.9224026203156ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.152743695469805e-11,).
+
+GC live:          5928.984 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410423.488 MiB
+
+After sweep 324: ,ϵ=0.0034348794354006882, time cost: 917.7266900539398s, expotential_time: 846.9133579730988ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.12136449110963e-11,).
+
+GC live:          5364.846 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410687.371 MiB
+
+After sweep 325: ,ϵ=0.003418453141576169, time cost: 932.8131439685822s, expotential_time: 856.7704813480377ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.1033048490366817e-11,).
+
+GC live:          5600.635 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410401.020 MiB
+
+After sweep 326: ,ϵ=0.003408646303304828, time cost: 931.1096680164337s, expotential_time: 858.9667038917542ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.099186025635681e-11,).
+
+GC live:          5784.889 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410274.598 MiB
+
+After sweep 327: ,ϵ=0.003402781716697681, time cost: 893.8192579746246s, expotential_time: 822.6559793949127ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.091211383101854e-11,).
+
+GC live:          5730.366 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410604.441 MiB
+
+After sweep 328: ,ϵ=0.0033968267804463563, time cost: 1026.495656967163s, expotential_time: 945.2074151039124ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.072160756884336e-11,).
+
+GC live:          5347.787 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410764.484 MiB
+
+After sweep 329: ,ϵ=0.0033920821424818126, time cost: 879.9032640457153s, expotential_time: 813.1623950004578ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.059022549870978e-11,).
+
+GC live:          6095.396 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410076.051 MiB
+
+After sweep 330: ,ϵ=0.0033857441756960857, time cost: 867.0651938915253s, expotential_time: 798.7341320514679ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.059380759363816e-11,).
+
+GC live:          5682.040 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410366.617 MiB
+
+After sweep 331: ,ϵ=0.0033749931562854106, time cost: 835.8766770362854s, expotential_time: 773.9084341526031ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.056903543299063e-11,).
+
+GC live:          5359.423 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410568.180 MiB
+
+After sweep 332: ,ϵ=0.003365641031199235, time cost: 872.914831161499s, expotential_time: 806.912246465683ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (3.0344222672532395e-11,).
+
+GC live:          5895.175 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410143.973 MiB
+
+After sweep 333: ,ϵ=0.0033554018544444714, time cost: 973.4223198890686s, expotential_time: 894.3952105045319ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.991011592803788e-11,).
+
+GC live:          6102.498 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410248.637 MiB
+
+After sweep 334: ,ϵ=0.003344528860823923, time cost: 937.4663670063019s, expotential_time: 865.042394399643ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.938666917381565e-11,).
+
+GC live:          5796.489 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410949.457 MiB
+
+After sweep 335: ,ϵ=0.0033347198178777467, time cost: 1094.0916051864624s, expotential_time: 990.5721797943115ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.8957072367316946e-11,).
+
+GC live:          5362.390 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410337.258 MiB
+
+After sweep 336: ,ϵ=0.003326458992332563, time cost: 1007.7076280117035s, expotential_time: 920.0037956237793ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.8744652095210213e-11,).
+
+GC live:          5329.689 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410626.168 MiB
+
+After sweep 337: ,ϵ=0.003319236767089601, time cost: 846.8979959487915s, expotential_time: 781.6414461135864ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.8689136830316608e-11,).
+
+GC live:          5773.275 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410544.691 MiB
+
+After sweep 338: ,ϵ=0.0033123625850659194, time cost: 836.7002241611481s, expotential_time: 775.1626753807068ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.8658141465396264e-11,).
+
+GC live:          5716.226 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410567.871 MiB
+
+After sweep 339: ,ϵ=0.0033080837045910546, time cost: 880.9586789608002s, expotential_time: 812.9714090824127ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.8563521783327923e-11,).
+
+GC live:          6158.866 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410210.273 MiB
+
+After sweep 340: ,ϵ=0.003297615880526689, time cost: 858.450070142746s, expotential_time: 793.7656002044678ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.8359139747096618e-11,).
+
+GC live:          5593.070 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410183.801 MiB
+
+After sweep 341: ,ϵ=0.0032876126828387136, time cost: 839.2829930782318s, expotential_time: 777.2263977527618ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.8045529202822124e-11,).
+
+GC live:          5722.913 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410423.008 MiB
+
+After sweep 342: ,ϵ=0.0032783231506946027, time cost: 836.7544350624084s, expotential_time: 775.9917161464691ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.7634000059329954e-11,).
+
+GC live:          5747.614 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410692.473 MiB
+
+After sweep 343: ,ϵ=0.003268149910569315, time cost: 840.2927160263062s, expotential_time: 778.3719394207001ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.7186191751680265e-11,).
+
+GC live:          5730.680 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410292.734 MiB
+
+After sweep 344: ,ϵ=0.003256399440771845, time cost: 862.9741728305817s, expotential_time: 796.3033494949341ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.6773314458046532e-11,).
+
+GC live:          5411.436 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410656.914 MiB
+
+After sweep 345: ,ϵ=0.00324654805806654, time cost: 921.8545339107513s, expotential_time: 850.717315196991ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.6450121557649007e-11,).
+
+GC live:          5769.632 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410521.539 MiB
+
+After sweep 346: ,ϵ=0.0032374237665562856, time cost: 901.7618608474731s, expotential_time: 832.7886772155762ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.628392776302576e-11,).
+
+GC live:          5351.830 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410523.504 MiB
+
+After sweep 347: ,ϵ=0.0032327822635461233, time cost: 861.3810482025146s, expotential_time: 795.2963025569916ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.6235632088044022e-11,).
+
+GC live:          5722.901 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        410469.883 MiB
+
+After sweep 348: ,ϵ=0.0032316609785213377, time cost: 1071.6606628894806s, expotential_time: 972.0908360481262ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.6191855276405016e-11,).
+
+GC live:          5395.832 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        407250.344 MiB
+
+After sweep 349: ,ϵ=0.0032298683559025656, time cost: 1299.603276014328s, expotential_time: 1170.969365119934ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.6126997139776042e-11,).
+
+GC live:          5674.278 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404819.480 MiB
+
+After sweep 350: ,ϵ=0.0032248804729770224, time cost: 1279.2401778697968s, expotential_time: 1150.4881389141083ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.6040148010395705e-11,).
+
+GC live:          5767.623 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404303.582 MiB
+
+After sweep 351: ,ϵ=0.0032171939537063887, time cost: 1388.9069499969482s, expotential_time: 1242.4496352672577ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.593367927092969e-11,).
+
+GC live:          6292.674 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404580.656 MiB
+
+After sweep 352: ,ϵ=0.0032091923610373056, time cost: 1350.6847188472748s, expotential_time: 1220.6833045482635ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.579754721354208e-11,).
+
+GC live:          5747.355 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404285.926 MiB
+
+After sweep 353: ,ϵ=0.003202465981843492, time cost: 1335.7805988788605s, expotential_time: 1202.5031588077545ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.5606894345202554e-11,).
+
+GC live:          5320.854 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404007.820 MiB
+
+After sweep 354: ,ϵ=0.0031955206820015974, time cost: 1343.5937459468842s, expotential_time: 1211.9472000598907ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.5414382937174756e-11,).
+
+GC live:          5494.244 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404519.613 MiB
+
+After sweep 355: ,ϵ=0.0031870158763553716, time cost: 1418.7672190666199s, expotential_time: 1270.7812056541443ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.5293617546647586e-11,).
+
+GC live:          5707.214 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404595.934 MiB
+
+After sweep 356: ,ϵ=0.003178397358636003, time cost: 1356.6945478916168s, expotential_time: 1223.2222645282745ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.523879998082476e-11,).
+
+GC live:          6366.356 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404244.066 MiB
+
+After sweep 357: ,ϵ=0.003171060641019097, time cost: 1277.309376001358s, expotential_time: 1145.24152135849ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.5142515937077994e-11,).
+
+GC live:          5532.170 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        405052.211 MiB
+
+After sweep 358: ,ϵ=0.0031660442722585506, time cost: 1253.4892818927765s, expotential_time: 1132.7390258312225ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.4908760448257597e-11,).
+
+GC live:          5446.205 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404562.609 MiB
+
+After sweep 359: ,ϵ=0.003155069927518187, time cost: 1319.9163181781769s, expotential_time: 1185.7702689170837ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.4569615127635765e-11,).
+
+GC live:          5317.387 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404334.254 MiB
+
+After sweep 360: ,ϵ=0.003139135059041474, time cost: 1357.4598081111908s, expotential_time: 1209.4298996925354ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.4271396807530092e-11,).
+
+GC live:          5800.931 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        405038.078 MiB
+
+After sweep 361: ,ϵ=0.0031298015209405483, time cost: 1356.8342869281769s, expotential_time: 1226.624443769455ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.413921544830921e-11,).
+
+GC live:          5796.833 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404293.125 MiB
+
+After sweep 362: ,ϵ=0.0031201260570951146, time cost: 1344.7942759990692s, expotential_time: 1206.4884452819824ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.4150182734929618e-11,).
+
+GC live:          5470.772 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404138.383 MiB
+
+After sweep 363: ,ϵ=0.0031135573334485074, time cost: 1319.2491040229797s, expotential_time: 1186.4904382228851ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.4189194447734677e-11,).
+
+GC live:          5651.794 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404491.500 MiB
+
+After sweep 364: ,ϵ=0.003112949554513915, time cost: 1358.1815299987793s, expotential_time: 1211.4250247478485ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.4137341434060836e-11,).
+
+GC live:          5652.015 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404101.664 MiB
+
+After sweep 365: ,ϵ=0.003113948524054156, time cost: 1404.1321699619293s, expotential_time: 1257.4887835979462ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.3968017967056177e-11,).
+
+GC live:          5964.054 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404897.051 MiB
+
+After sweep 366: ,ϵ=0.0031112314646003173, time cost: 1294.2090361118317s, expotential_time: 1170.7569539546967ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.3741173005020168e-11,).
+
+GC live:          5673.335 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403971.746 MiB
+
+After sweep 367: ,ϵ=0.003103722729676616, time cost: 1315.8525819778442s, expotential_time: 1190.0927321910858ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.346657472623975e-11,).
+
+GC live:          6350.655 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403820.809 MiB
+
+After sweep 368: ,ϵ=0.0030939298836181674, time cost: 1308.243978023529s, expotential_time: 1183.7994933128357ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.3125986614642346e-11,).
+
+GC live:          5718.104 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404410.027 MiB
+
+After sweep 369: ,ϵ=0.003084339804947152, time cost: 1335.2598099708557s, expotential_time: 1199.7321174144745ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.2766488667180312e-11,).
+
+GC live:          6355.176 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404306.129 MiB
+
+After sweep 370: ,ϵ=0.003074326638907966, time cost: 1354.652184009552s, expotential_time: 1225.7824103832245ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.245700903398892e-11,).
+
+GC live:          6244.402 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404370.266 MiB
+
+After sweep 371: ,ϵ=0.0030637007329578953, time cost: 1342.5520009994507s, expotential_time: 1209.6642560958862ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.2211657371362723e-11,).
+
+GC live:          6288.309 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404590.953 MiB
+
+After sweep 372: ,ϵ=0.003053851824155651, time cost: 1396.9750618934631s, expotential_time: 1258.6203908920288ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.2019519878219365e-11,).
+
+GC live:          5365.329 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404141.848 MiB
+
+After sweep 373: ,ϵ=0.003046671067787205, time cost: 1318.9260277748108s, expotential_time: 1196.550748348236ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.1854216703001676e-11,).
+
+GC live:          6292.779 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404833.711 MiB
+
+After sweep 374: ,ϵ=0.003043391929085109, time cost: 1483.715320110321s, expotential_time: 1328.947223186493ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.1704433031868846e-11,).
+
+GC live:          6207.194 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403937.242 MiB
+
+After sweep 375: ,ϵ=0.003041048517420359, time cost: 1347.9995429515839s, expotential_time: 1217.5992677211761ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.1535725453626366e-11,).
+
+GC live:          5717.494 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404143.207 MiB
+
+After sweep 376: ,ϵ=0.0030363666637994733, time cost: 1385.7968301773071s, expotential_time: 1232.524424314499ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.129890816123504e-11,).
+
+GC live:          6236.740 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404507.723 MiB
+
+After sweep 377: ,ϵ=0.003029692599099278, time cost: 1331.8181641101837s, expotential_time: 1188.6507935523987ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.1054072368234035e-11,).
+
+GC live:          6040.399 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404541.906 MiB
+
+After sweep 378: ,ϵ=0.003022253458163188, time cost: 1370.474592924118s, expotential_time: 1227.967478275299ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.0926841467649485e-11,).
+
+GC live:          6363.825 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403825.137 MiB
+
+After sweep 379: ,ϵ=0.0030148272779898662, time cost: 1306.4957401752472s, expotential_time: 1172.5458743572235ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.091677407341208e-11,).
+
+GC live:          5648.033 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404595.797 MiB
+
+After sweep 380: ,ϵ=0.003006853489158057, time cost: 1362.2449719905853s, expotential_time: 1218.4386630058289ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.0958335592683268e-11,).
+
+GC live:          5697.596 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404571.547 MiB
+
+After sweep 381: ,ϵ=0.0029989363096140902, time cost: 1355.4550340175629s, expotential_time: 1208.7627289295197ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.1021834820194695e-11,).
+
+GC live:          6292.668 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403756.340 MiB
+
+After sweep 382: ,ϵ=0.0029927842700230084, time cost: 1334.4450941085815s, expotential_time: 1195.684868812561ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.0981174236709498e-11,).
+
+GC live:          6361.426 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403922.203 MiB
+
+After sweep 383: ,ϵ=0.0029871641186114293, time cost: 1365.733883857727s, expotential_time: 1223.9084646701813ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.0726569438684174e-11,).
+
+GC live:          6034.509 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404394.770 MiB
+
+After sweep 384: ,ϵ=0.002980550280144904, time cost: 1320.280648946762s, expotential_time: 1185.1798787117004ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.036907143380181e-11,).
+
+GC live:          6506.641 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404048.574 MiB
+
+After sweep 385: ,ϵ=0.002974217980306188, time cost: 1416.9148390293121s, expotential_time: 1267.8925523757935ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (2.0075180040831202e-11,).
+
+GC live:          6521.232 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403935.188 MiB
+
+After sweep 386: ,ϵ=0.0029698019220242245, time cost: 1355.280170917511s, expotential_time: 1213.0368852615356ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.9901109071940464e-11,).
+
+GC live:          6460.873 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403756.461 MiB
+
+After sweep 387: ,ϵ=0.0029666051302942448, time cost: 1377.2723689079285s, expotential_time: 1226.349026441574ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.9787587568513836e-11,).
+
+GC live:          6194.011 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        404112.215 MiB
+
+After sweep 388: ,ϵ=0.0029610708904295293, time cost: 1398.230192899704s, expotential_time: 1246.6973769664764ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.9691594822135025e-11,).
+
+GC live:          5461.743 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403684.375 MiB
+
+After sweep 389: ,ϵ=0.002951097871747128, time cost: 1398.402075767517s, expotential_time: 1248.576501607895ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.963209324023503e-11,).
+
+GC live:          6463.047 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403561.859 MiB
+
+After sweep 390: ,ϵ=0.0029393079157335323, time cost: 1362.2413330078125s, expotential_time: 1208.372108221054ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.9560711725793442e-11,).
+
+GC live:          6414.234 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403452.914 MiB
+
+After sweep 391: ,ϵ=0.0029283759638517428, time cost: 1405.8374559879303s, expotential_time: 1257.7755389213562ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.9465170603559154e-11,).
+
+GC live:          5526.559 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403315.344 MiB
+
+After sweep 392: ,ϵ=0.002918952089839062, time cost: 1384.2892248630524s, expotential_time: 1234.7985429763794ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.9388372572640712e-11,).
+
+GC live:          6418.708 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403206.648 MiB
+
+After sweep 393: ,ϵ=0.002911913460341528, time cost: 1347.5171270370483s, expotential_time: 1204.4845659732819ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.9315152054808138e-11,).
+
+GC live:          6105.071 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403193.305 MiB
+
+After sweep 394: ,ϵ=0.002907757275390266, time cost: 1515.657567024231s, expotential_time: 1349.1650619506836ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.9170631716304088e-11,).
+
+GC live:          5713.324 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403414.957 MiB
+
+After sweep 395: ,ϵ=0.0029048356062653454, time cost: 1389.9116399288177s, expotential_time: 1238.8977193832397ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.8905105873705988e-11,).
+
+GC live:          6056.042 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403480.879 MiB
+
+After sweep 396: ,ϵ=0.002901538639197885, time cost: 1432.0352900028229s, expotential_time: 1272.4837055206299ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.8588049199596445e-11,).
+
+GC live:          5504.715 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403131.465 MiB
+
+After sweep 397: ,ϵ=0.0028967658008879705, time cost: 1393.6232748031616s, expotential_time: 1232.5270240306854ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.838105236437975e-11,).
+
+GC live:          6356.492 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403182.070 MiB
+
+After sweep 398: ,ϵ=0.00288855512048705, time cost: 1413.471745967865s, expotential_time: 1248.9674634933472ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.834833412563028e-11,).
+
+GC live:          6453.047 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403536.520 MiB
+
+After sweep 399: ,ϵ=0.002876054972089499, time cost: 1443.111125946045s, expotential_time: 1283.9405808448792ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.8375767593151444e-11,).
+
+GC live:          5723.573 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403210.953 MiB
+
+After sweep 400: ,ϵ=0.0028606306360340365, time cost: 1379.7394850254059s, expotential_time: 1230.1453177928925ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.8366405068962008e-11,).
+
+GC live:          6426.409 MiB
+JIT:                13.746 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403504.441 MiB
+
+After sweep 401: ,ϵ=0.0028465912537458376, time cost: 1454.4855859279633s, expotential_time: 1301.0161180496216ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.8285397684359128e-11,).
+
+GC live:          6150.756 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        402942.719 MiB
+
+After sweep 402: ,ϵ=0.0028375592886639546, time cost: 1376.238713979721s, expotential_time: 1218.9432835578918ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.8077715777600117e-11,).
+
+GC live:          6302.391 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403403.375 MiB
+
+After sweep 403: ,ϵ=0.0028336807505684332, time cost: 1380.2443099021912s, expotential_time: 1232.794000864029ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.775708981104152e-11,).
+
+GC live:          6313.047 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403202.379 MiB
+
+After sweep 404: ,ϵ=0.002832799060910339, time cost: 1337.7778840065002s, expotential_time: 1190.0195724964142ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.7421914056552512e-11,).
+
+GC live:          5621.929 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403798.199 MiB
+
+After sweep 405: ,ϵ=0.002831296125008767, time cost: 1472.3118250370026s, expotential_time: 1299.571598291397ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.717124557231328e-11,).
+
+GC live:          6477.431 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403501.656 MiB
+
+After sweep 406: ,ϵ=0.0028276670670673897, time cost: 1389.2861459255219s, expotential_time: 1242.317162513733ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.7060095941068035e-11,).
+
+GC live:          6195.367 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403666.316 MiB
+
+After sweep 407: ,ϵ=0.0028215516914634415, time cost: 1342.7160971164703s, expotential_time: 1196.461529493332ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.7011904391298925e-11,).
+
+GC live:          5647.845 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403712.086 MiB
+
+After sweep 408: ,ϵ=0.002810379298726446, time cost: 1397.3170869350433s, expotential_time: 1243.5703206062317ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.6894522343622706e-11,).
+
+GC live:          5689.447 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403575.082 MiB
+
+After sweep 409: ,ϵ=0.00279471020970778, time cost: 1375.686636209488s, expotential_time: 1220.6822850704193ConvergenceInfo: one converged value after 1 iterations and 9 applications of the linear map;
+norms of residuals are given by (1.6708485420183744e-11,).
+
+GC live:          5766.523 MiB
+JIT:                13.761 MiB
+Max. RSS:         8939.184 MiB
+Tot mem:         515791.035 MiB
+Free mem:        403277.359 MiB
+
